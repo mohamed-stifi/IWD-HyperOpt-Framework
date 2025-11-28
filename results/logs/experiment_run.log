@@ -1,0 +1,1841 @@
+2025-11-27 21:09:59,600 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | SVM | RandomSearch ---
+2025-11-27 21:09:59,613 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:09:59,698 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:09:59,707 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:10:10,416 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 1: Best Score = 0.8097
+2025-11-27 21:10:10,563 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 2: Best Score = 0.9667
+2025-11-27 21:10:10,700 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 3: Best Score = 0.9667
+2025-11-27 21:10:10,788 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 4: Best Score = 0.9667
+2025-11-27 21:10:10,903 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 5: Best Score = 0.9667
+2025-11-27 21:10:11,063 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 6: Best Score = 0.9667
+2025-11-27 21:10:11,420 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 7: Best Score = 0.9667
+2025-11-27 21:10:11,520 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 8: Best Score = 0.9667
+2025-11-27 21:10:11,668 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 9: Best Score = 0.9667
+2025-11-27 21:10:11,837 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 10: Best Score = 0.9667
+2025-11-27 21:10:11,980 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 11: Best Score = 0.9667
+2025-11-27 21:10:12,203 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 12: Best Score = 0.9667
+2025-11-27 21:10:12,321 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 13: Best Score = 0.9667
+2025-11-27 21:10:12,401 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 14: Best Score = 0.9690
+2025-11-27 21:10:12,483 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 15: Best Score = 0.9690
+2025-11-27 21:10:12,596 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 16: Best Score = 0.9690
+2025-11-27 21:10:12,991 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 17: Best Score = 0.9690
+2025-11-27 21:10:13,079 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 18: Best Score = 0.9690
+2025-11-27 21:10:13,170 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 19: Best Score = 0.9690
+2025-11-27 21:10:13,179 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 20: Best Score = 0.9690
+2025-11-27 21:10:13,186 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 21: Best Score = 0.9690
+2025-11-27 21:10:13,317 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 22: Best Score = 0.9690
+2025-11-27 21:10:13,435 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 23: Best Score = 0.9690
+2025-11-27 21:10:13,655 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 24: Best Score = 0.9690
+2025-11-27 21:10:13,888 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 25: Best Score = 0.9690
+2025-11-27 21:10:14,083 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 26: Best Score = 0.9690
+2025-11-27 21:10:14,294 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 27: Best Score = 0.9690
+2025-11-27 21:10:14,513 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 28: Best Score = 0.9690
+2025-11-27 21:10:14,520 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 29: Best Score = 0.9690
+2025-11-27 21:10:14,814 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 30: Best Score = 0.9690
+2025-11-27 21:10:14,817 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 31: Best Score = 0.9690
+2025-11-27 21:10:15,099 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 32: Best Score = 0.9690
+2025-11-27 21:10:15,120 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 33: Best Score = 0.9690
+2025-11-27 21:10:15,138 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 34: Best Score = 0.9690
+2025-11-27 21:10:15,157 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 35: Best Score = 0.9690
+2025-11-27 21:10:15,309 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 36: Best Score = 0.9690
+2025-11-27 21:10:15,601 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 37: Best Score = 0.9690
+2025-11-27 21:10:15,827 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 38: Best Score = 0.9690
+2025-11-27 21:10:16,213 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 39: Best Score = 0.9690
+2025-11-27 21:10:16,386 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 40: Best Score = 0.9690
+2025-11-27 21:10:20,076 - HPO_Experiment - INFO - Finished. Best Score: 0.9690
+2025-11-27 21:10:20,079 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | SVM | GridSearch ---
+2025-11-27 21:10:20,084 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:10:20,100 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:10:20,102 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:10:21,307 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 1: Best Score = 0.9559
+2025-11-27 21:10:21,374 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 2: Best Score = 0.9559
+2025-11-27 21:10:21,439 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 3: Best Score = 0.9601
+2025-11-27 21:10:21,505 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 4: Best Score = 0.9601
+2025-11-27 21:10:21,557 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 5: Best Score = 0.9690
+2025-11-27 21:10:21,694 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 6: Best Score = 0.9690
+2025-11-27 21:10:21,783 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 7: Best Score = 0.9690
+2025-11-27 21:10:21,855 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 8: Best Score = 0.9690
+2025-11-27 21:10:21,939 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 9: Best Score = 0.9690
+2025-11-27 21:10:22,011 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 10: Best Score = 0.9690
+2025-11-27 21:10:22,063 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 11: Best Score = 0.9690
+2025-11-27 21:10:22,114 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 12: Best Score = 0.9690
+2025-11-27 21:10:22,170 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 13: Best Score = 0.9690
+2025-11-27 21:10:22,243 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 14: Best Score = 0.9690
+2025-11-27 21:10:22,294 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 15: Best Score = 0.9690
+2025-11-27 21:10:22,346 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 16: Best Score = 0.9690
+2025-11-27 21:10:22,453 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 17: Best Score = 0.9690
+2025-11-27 21:10:22,517 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 18: Best Score = 0.9690
+2025-11-27 21:10:22,602 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 19: Best Score = 0.9690
+2025-11-27 21:10:22,676 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 20: Best Score = 0.9690
+2025-11-27 21:10:22,741 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 21: Best Score = 0.9690
+2025-11-27 21:10:22,793 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 22: Best Score = 0.9690
+2025-11-27 21:10:22,845 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 23: Best Score = 0.9690
+2025-11-27 21:10:22,938 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 24: Best Score = 0.9690
+2025-11-27 21:10:23,014 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 25: Best Score = 0.9690
+2025-11-27 21:10:23,156 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 26: Best Score = 0.9690
+2025-11-27 21:10:23,210 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 27: Best Score = 0.9690
+2025-11-27 21:10:23,284 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 28: Best Score = 0.9690
+2025-11-27 21:10:23,337 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 29: Best Score = 0.9690
+2025-11-27 21:10:23,390 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 30: Best Score = 0.9690
+2025-11-27 21:10:23,465 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 31: Best Score = 0.9690
+2025-11-27 21:10:23,590 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 32: Best Score = 0.9690
+2025-11-27 21:10:23,675 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 33: Best Score = 0.9690
+2025-11-27 21:10:23,760 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 34: Best Score = 0.9690
+2025-11-27 21:10:23,834 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 35: Best Score = 0.9690
+2025-11-27 21:10:23,898 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 36: Best Score = 0.9690
+2025-11-27 21:10:23,950 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 37: Best Score = 0.9690
+2025-11-27 21:10:24,018 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 38: Best Score = 0.9690
+2025-11-27 21:10:24,091 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 39: Best Score = 0.9690
+2025-11-27 21:10:24,155 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 40: Best Score = 0.9690
+2025-11-27 21:10:24,300 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 41: Best Score = 0.9690
+2025-11-27 21:10:24,343 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 42: Best Score = 0.9690
+2025-11-27 21:10:24,487 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 43: Best Score = 0.9690
+2025-11-27 21:10:24,555 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 44: Best Score = 0.9690
+2025-11-27 21:10:24,612 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 45: Best Score = 0.9690
+2025-11-27 21:10:24,679 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 46: Best Score = 0.9690
+2025-11-27 21:10:24,746 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 47: Best Score = 0.9690
+2025-11-27 21:10:24,804 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 48: Best Score = 0.9690
+2025-11-27 21:10:24,873 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 49: Best Score = 0.9690
+2025-11-27 21:10:24,957 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 50: Best Score = 0.9690
+2025-11-27 21:10:25,014 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 51: Best Score = 0.9690
+2025-11-27 21:10:25,123 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 52: Best Score = 0.9690
+2025-11-27 21:10:25,189 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 53: Best Score = 0.9690
+2025-11-27 21:10:25,285 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 54: Best Score = 0.9690
+2025-11-27 21:10:25,355 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 55: Best Score = 0.9690
+2025-11-27 21:10:25,413 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 56: Best Score = 0.9690
+2025-11-27 21:10:25,484 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 57: Best Score = 0.9690
+2025-11-27 21:10:25,538 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 58: Best Score = 0.9690
+2025-11-27 21:10:25,603 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 59: Best Score = 0.9690
+2025-11-27 21:10:25,668 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 60: Best Score = 0.9690
+2025-11-27 21:10:25,755 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 61: Best Score = 0.9690
+2025-11-27 21:10:25,797 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 62: Best Score = 0.9690
+2025-11-27 21:10:25,863 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 63: Best Score = 0.9690
+2025-11-27 21:10:25,945 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 64: Best Score = 0.9690
+2025-11-27 21:10:26,008 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 65: Best Score = 0.9690
+2025-11-27 21:10:26,061 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 66: Best Score = 0.9690
+2025-11-27 21:10:26,142 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 67: Best Score = 0.9690
+2025-11-27 21:10:26,228 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 68: Best Score = 0.9690
+2025-11-27 21:10:26,290 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 69: Best Score = 0.9690
+2025-11-27 21:10:26,353 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 70: Best Score = 0.9690
+2025-11-27 21:10:26,409 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 71: Best Score = 0.9690
+2025-11-27 21:10:26,472 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 72: Best Score = 0.9690
+2025-11-27 21:10:26,525 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 73: Best Score = 0.9690
+2025-11-27 21:10:26,598 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 74: Best Score = 0.9690
+2025-11-27 21:10:26,652 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 75: Best Score = 0.9690
+2025-11-27 21:10:28,033 - HPO_Experiment - INFO - Finished. Best Score: 0.9690
+2025-11-27 21:10:28,037 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | SVM | IWD_Base ---
+2025-11-27 21:10:28,040 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:10:28,064 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:10:28,066 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:10:30,343 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 1: Best Score = 0.9601
+2025-11-27 21:10:30,730 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 2: Best Score = 0.9602
+2025-11-27 21:10:30,737 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 3: Best Score = 0.9602
+2025-11-27 21:10:30,742 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 4: Best Score = 0.9602
+2025-11-27 21:10:30,748 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 5: Best Score = 0.9602
+2025-11-27 21:10:30,755 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 6: Best Score = 0.9602
+2025-11-27 21:10:30,763 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 7: Best Score = 0.9602
+2025-11-27 21:10:30,769 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 8: Best Score = 0.9602
+2025-11-27 21:10:30,778 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 9: Best Score = 0.9602
+2025-11-27 21:10:30,786 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 10: Best Score = 0.9602
+2025-11-27 21:10:30,794 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 11: Best Score = 0.9602
+2025-11-27 21:10:30,799 - HPO_Experiment - INFO - Early stopping triggered.
+2025-11-27 21:10:31,983 - HPO_Experiment - INFO - Finished. Best Score: 0.9602
+2025-11-27 21:10:31,986 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | SVM | IWD_Fuzzy ---
+2025-11-27 21:10:31,990 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:10:32,026 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:10:32,029 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:10:33,752 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 0: Diversity=0.70, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,761 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 1: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,767 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 2: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,775 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 3: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,781 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 4: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,787 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 5: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,793 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 6: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,800 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 7: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,808 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 8: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,815 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 9: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,822 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 10: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,829 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 11: Diversity=0.30, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,837 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 12: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,843 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 13: Diversity=0.30, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,850 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 14: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,857 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 15: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,864 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 16: Diversity=0.30, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,869 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 17: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,876 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 18: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,882 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 19: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,889 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 20: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,897 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 21: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,903 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 22: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,910 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 23: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,917 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 24: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,924 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 25: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,931 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 26: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,938 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 27: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,944 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 28: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,952 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 29: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,959 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 30: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,966 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 31: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:33,972 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 32: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,978 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 33: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,984 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 34: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,992 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 35: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:33,999 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 36: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:34,007 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 37: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:34,014 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 38: Diversity=0.40, New Rho=0.72, Best Score = 0.9622
+2025-11-27 21:10:34,021 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 39: Diversity=0.50, New Rho=0.90, Best Score = 0.9622
+2025-11-27 21:10:35,061 - HPO_Experiment - INFO - Finished. Best Score: 0.9622
+2025-11-27 21:10:35,063 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | SVM | IWD_Requisimule_LS ---
+2025-11-27 21:10:35,065 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:10:35,084 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:10:35,086 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:10:37,930 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 0: Best Score = 0.9690
+2025-11-27 21:10:38,390 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 1: Best Score = 0.9690
+2025-11-27 21:10:38,399 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 2: Best Score = 0.9690
+2025-11-27 21:10:38,407 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 3: Best Score = 0.9690
+2025-11-27 21:10:38,419 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 4: Best Score = 0.9690
+2025-11-27 21:10:38,428 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:10:38,431 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 5: Best Score = 0.9690
+2025-11-27 21:10:39,319 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 6: Best Score = 0.9690
+2025-11-27 21:10:39,524 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 7: Best Score = 0.9690
+2025-11-27 21:10:39,536 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 8: Best Score = 0.9690
+2025-11-27 21:10:39,548 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 9: Best Score = 0.9690
+2025-11-27 21:10:39,560 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:10:39,564 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 10: Best Score = 0.9690
+2025-11-27 21:10:40,027 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 11: Best Score = 0.9690
+2025-11-27 21:10:40,035 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 12: Best Score = 0.9690
+2025-11-27 21:10:40,041 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 13: Best Score = 0.9690
+2025-11-27 21:10:40,049 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 14: Best Score = 0.9690
+2025-11-27 21:10:40,055 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:10:40,059 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 15: Best Score = 0.9690
+2025-11-27 21:10:41,030 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 16: Best Score = 0.9690
+2025-11-27 21:10:41,038 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 17: Best Score = 0.9690
+2025-11-27 21:10:41,049 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 18: Best Score = 0.9690
+2025-11-27 21:10:41,058 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 19: Best Score = 0.9690
+2025-11-27 21:10:41,067 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:10:41,072 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 20: Best Score = 0.9690
+2025-11-27 21:10:41,080 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 21: Best Score = 0.9690
+2025-11-27 21:10:41,088 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 22: Best Score = 0.9690
+2025-11-27 21:10:41,097 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 23: Best Score = 0.9690
+2025-11-27 21:10:41,106 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 24: Best Score = 0.9690
+2025-11-27 21:10:41,114 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:10:41,119 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 25: Best Score = 0.9690
+2025-11-27 21:10:41,128 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 26: Best Score = 0.9690
+2025-11-27 21:10:41,138 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 27: Best Score = 0.9690
+2025-11-27 21:10:41,145 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 28: Best Score = 0.9690
+2025-11-27 21:10:41,152 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 29: Best Score = 0.9690
+2025-11-27 21:10:41,160 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:10:41,165 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 30: Best Score = 0.9690
+2025-11-27 21:10:41,332 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 31: Best Score = 0.9690
+2025-11-27 21:10:41,346 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 32: Best Score = 0.9690
+2025-11-27 21:10:41,360 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 33: Best Score = 0.9690
+2025-11-27 21:10:41,374 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 34: Best Score = 0.9690
+2025-11-27 21:10:41,385 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:10:41,391 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 35: Best Score = 0.9690
+2025-11-27 21:10:41,403 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 36: Best Score = 0.9690
+2025-11-27 21:10:41,411 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 37: Best Score = 0.9690
+2025-11-27 21:10:41,421 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 38: Best Score = 0.9690
+2025-11-27 21:10:41,431 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 39: Best Score = 0.9690
+2025-11-27 21:10:42,480 - HPO_Experiment - INFO - Finished. Best Score: 0.9690
+2025-11-27 21:10:42,483 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | SVM | IWD_Swarm ---
+2025-11-27 21:10:42,486 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:10:42,510 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:10:42,512 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:10:44,954 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 0: Best Score = 0.9647
+2025-11-27 21:10:44,961 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 1: Best Score = 0.9647
+2025-11-27 21:10:44,968 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 2: Best Score = 0.9647
+2025-11-27 21:10:44,973 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 3: Best Score = 0.9647
+2025-11-27 21:10:44,979 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 4: Best Score = 0.9647
+2025-11-27 21:10:44,985 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 5: Best Score = 0.9647
+2025-11-27 21:10:44,991 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 6: Best Score = 0.9647
+2025-11-27 21:10:44,998 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 7: Best Score = 0.9647
+2025-11-27 21:10:45,010 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 8: Best Score = 0.9647
+2025-11-27 21:10:45,016 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 9: Best Score = 0.9647
+2025-11-27 21:10:45,023 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 10: Best Score = 0.9647
+2025-11-27 21:10:45,028 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 11: Best Score = 0.9647
+2025-11-27 21:10:45,036 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 12: Best Score = 0.9647
+2025-11-27 21:10:45,043 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 13: Best Score = 0.9647
+2025-11-27 21:10:45,050 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 14: Best Score = 0.9647
+2025-11-27 21:10:45,059 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 15: Best Score = 0.9647
+2025-11-27 21:10:45,067 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 16: Best Score = 0.9647
+2025-11-27 21:10:45,074 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 17: Best Score = 0.9647
+2025-11-27 21:10:45,081 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 18: Best Score = 0.9647
+2025-11-27 21:10:45,089 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 19: Best Score = 0.9647
+2025-11-27 21:10:45,098 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 20: Best Score = 0.9647
+2025-11-27 21:10:45,106 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 21: Best Score = 0.9647
+2025-11-27 21:10:45,114 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 22: Best Score = 0.9647
+2025-11-27 21:10:45,122 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 23: Best Score = 0.9647
+2025-11-27 21:10:45,129 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 24: Best Score = 0.9647
+2025-11-27 21:10:45,136 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 25: Best Score = 0.9647
+2025-11-27 21:10:45,146 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 26: Best Score = 0.9647
+2025-11-27 21:10:45,155 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 27: Best Score = 0.9647
+2025-11-27 21:10:45,165 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 28: Best Score = 0.9647
+2025-11-27 21:10:45,172 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 29: Best Score = 0.9647
+2025-11-27 21:10:45,181 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 30: Best Score = 0.9647
+2025-11-27 21:10:45,190 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 31: Best Score = 0.9647
+2025-11-27 21:10:45,199 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 32: Best Score = 0.9647
+2025-11-27 21:10:45,208 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 33: Best Score = 0.9647
+2025-11-27 21:10:45,214 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 34: Best Score = 0.9647
+2025-11-27 21:10:45,223 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 35: Best Score = 0.9647
+2025-11-27 21:10:45,232 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 36: Best Score = 0.9647
+2025-11-27 21:10:45,240 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 37: Best Score = 0.9647
+2025-11-27 21:10:45,252 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 38: Best Score = 0.9647
+2025-11-27 21:10:45,262 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 39: Best Score = 0.9647
+2025-11-27 21:10:46,374 - HPO_Experiment - INFO - Finished. Best Score: 0.9647
+2025-11-27 21:10:46,377 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | SVM | IWD_HMM ---
+2025-11-27 21:10:46,379 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:10:46,403 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:10:46,409 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:10:48,058 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 0: State=1, Imp=inf, Best Score = 0.9518
+2025-11-27 21:10:48,245 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 1: State=0, Imp=-0.0069, Best Score = 0.9518
+2025-11-27 21:10:48,323 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 2: State=0, Imp=0.0196, Best Score = 0.9645
+2025-11-27 21:10:48,333 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 3: State=0, Imp=-0.0196, Best Score = 0.9645
+2025-11-27 21:10:48,425 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 4: State=0, Imp=0.0039, Best Score = 0.9645
+2025-11-27 21:10:48,435 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 5: State=0, Imp=-0.0039, Best Score = 0.9645
+2025-11-27 21:10:48,444 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 6: State=0, Imp=0.0039, Best Score = 0.9645
+2025-11-27 21:10:48,453 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 7: State=0, Imp=-0.0039, Best Score = 0.9645
+2025-11-27 21:10:48,544 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 8: State=0, Imp=0.0001, Best Score = 0.9645
+2025-11-27 21:10:48,555 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 9: State=0, Imp=-0.0001, Best Score = 0.9645
+2025-11-27 21:10:48,564 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 10: State=0, Imp=0.0039, Best Score = 0.9645
+2025-11-27 21:10:48,571 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 11: State=0, Imp=-0.0039, Best Score = 0.9645
+2025-11-27 21:10:48,578 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 12: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,586 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 13: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,594 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 14: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,601 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 15: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,609 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 16: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,616 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 17: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,625 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 18: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,633 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 19: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,642 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 20: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,651 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 21: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,660 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 22: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,671 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 23: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,680 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 24: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,686 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 25: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,695 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 26: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,702 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 27: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,711 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 28: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,719 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 29: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,727 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 30: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,735 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 31: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,753 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 32: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,772 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 33: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,780 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 34: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,788 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 35: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,796 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 36: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,805 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 37: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,815 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 38: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:48,824 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 39: State=0, Imp=0.0000, Best Score = 0.9645
+2025-11-27 21:10:50,093 - HPO_Experiment - INFO - Finished. Best Score: 0.9645
+2025-11-27 21:10:50,097 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | GradientBoosting | RandomSearch ---
+2025-11-27 21:10:50,102 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:10:50,130 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:10:50,133 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:10:52,917 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 1: Best Score = 0.9493
+2025-11-27 21:10:56,437 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 2: Best Score = 0.9493
+2025-11-27 21:10:59,550 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 3: Best Score = 0.9535
+2025-11-27 21:11:00,471 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 4: Best Score = 0.9535
+2025-11-27 21:11:00,477 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 5: Best Score = 0.9535
+2025-11-27 21:11:02,917 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 6: Best Score = 0.9535
+2025-11-27 21:11:05,448 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 7: Best Score = 0.9579
+2025-11-27 21:11:06,427 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 8: Best Score = 0.9579
+2025-11-27 21:11:10,474 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 9: Best Score = 0.9579
+2025-11-27 21:11:11,591 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 10: Best Score = 0.9579
+2025-11-27 21:11:13,287 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 11: Best Score = 0.9579
+2025-11-27 21:11:14,925 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 12: Best Score = 0.9579
+2025-11-27 21:11:16,994 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 13: Best Score = 0.9579
+2025-11-27 21:11:22,229 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 14: Best Score = 0.9579
+2025-11-27 21:11:23,274 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 15: Best Score = 0.9579
+2025-11-27 21:11:23,957 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 16: Best Score = 0.9579
+2025-11-27 21:11:27,746 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 17: Best Score = 0.9579
+2025-11-27 21:11:27,750 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 18: Best Score = 0.9579
+2025-11-27 21:11:29,608 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 19: Best Score = 0.9579
+2025-11-27 21:11:29,614 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 20: Best Score = 0.9579
+2025-11-27 21:11:29,619 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 21: Best Score = 0.9579
+2025-11-27 21:11:31,409 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 22: Best Score = 0.9579
+2025-11-27 21:11:31,414 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 23: Best Score = 0.9579
+2025-11-27 21:11:31,420 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 24: Best Score = 0.9579
+2025-11-27 21:11:35,219 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 25: Best Score = 0.9579
+2025-11-27 21:11:35,223 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 26: Best Score = 0.9579
+2025-11-27 21:11:35,229 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 27: Best Score = 0.9579
+2025-11-27 21:11:37,802 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 28: Best Score = 0.9579
+2025-11-27 21:11:44,284 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 29: Best Score = 0.9581
+2025-11-27 21:11:44,906 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 30: Best Score = 0.9581
+2025-11-27 21:11:44,911 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 31: Best Score = 0.9581
+2025-11-27 21:11:47,638 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 32: Best Score = 0.9581
+2025-11-27 21:11:47,641 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 33: Best Score = 0.9581
+2025-11-27 21:11:47,649 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 34: Best Score = 0.9581
+2025-11-27 21:11:49,751 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 35: Best Score = 0.9581
+2025-11-27 21:11:49,756 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 36: Best Score = 0.9581
+2025-11-27 21:11:51,651 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 37: Best Score = 0.9581
+2025-11-27 21:11:53,103 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 38: Best Score = 0.9581
+2025-11-27 21:11:53,107 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 39: Best Score = 0.9581
+2025-11-27 21:11:58,857 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 40: Best Score = 0.9581
+2025-11-27 21:12:00,370 - HPO_Experiment - INFO - Finished. Best Score: 0.9581
+2025-11-27 21:12:00,377 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | GradientBoosting | GridSearch ---
+2025-11-27 21:12:00,391 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:12:00,462 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:12:00,477 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:12:04,438 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 1: Best Score = 0.9579
+2025-11-27 21:12:07,106 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 2: Best Score = 0.9579
+2025-11-27 21:12:08,731 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 3: Best Score = 0.9579
+2025-11-27 21:12:10,533 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 4: Best Score = 0.9581
+2025-11-27 21:12:11,999 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 5: Best Score = 0.9581
+2025-11-27 21:12:12,849 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 6: Best Score = 0.9581
+2025-11-27 21:12:14,131 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 7: Best Score = 0.9581
+2025-11-27 21:12:17,698 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 8: Best Score = 0.9581
+2025-11-27 21:12:18,769 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 9: Best Score = 0.9581
+2025-11-27 21:12:20,743 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 10: Best Score = 0.9581
+2025-11-27 21:12:22,729 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 11: Best Score = 0.9581
+2025-11-27 21:12:24,973 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 12: Best Score = 0.9581
+2025-11-27 21:12:26,646 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 13: Best Score = 0.9581
+2025-11-27 21:12:27,796 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 14: Best Score = 0.9581
+2025-11-27 21:12:33,040 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 15: Best Score = 0.9581
+2025-11-27 21:12:35,078 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 16: Best Score = 0.9581
+2025-11-27 21:12:35,802 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 17: Best Score = 0.9581
+2025-11-27 21:12:36,835 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 18: Best Score = 0.9581
+2025-11-27 21:12:37,841 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 19: Best Score = 0.9581
+2025-11-27 21:12:41,059 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 20: Best Score = 0.9581
+2025-11-27 21:12:43,809 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 21: Best Score = 0.9581
+2025-11-27 21:12:46,788 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 22: Best Score = 0.9581
+2025-11-27 21:12:49,466 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 23: Best Score = 0.9581
+2025-11-27 21:12:51,446 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 24: Best Score = 0.9581
+2025-11-27 21:12:54,538 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 25: Best Score = 0.9581
+2025-11-27 21:13:00,232 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 26: Best Score = 0.9581
+2025-11-27 21:13:03,627 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 27: Best Score = 0.9581
+2025-11-27 21:13:07,078 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 28: Best Score = 0.9581
+2025-11-27 21:13:10,718 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 29: Best Score = 0.9581
+2025-11-27 21:13:14,711 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 30: Best Score = 0.9581
+2025-11-27 21:13:16,612 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 31: Best Score = 0.9581
+2025-11-27 21:13:17,662 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 32: Best Score = 0.9581
+2025-11-27 21:13:18,647 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 33: Best Score = 0.9581
+2025-11-27 21:13:21,949 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 34: Best Score = 0.9581
+2025-11-27 21:13:23,094 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 35: Best Score = 0.9581
+2025-11-27 21:13:24,872 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 36: Best Score = 0.9581
+2025-11-27 21:13:26,889 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 37: Best Score = 0.9581
+2025-11-27 21:13:27,601 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 38: Best Score = 0.9581
+2025-11-27 21:13:31,343 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 39: Best Score = 0.9581
+2025-11-27 21:13:33,094 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 40: Best Score = 0.9581
+2025-11-27 21:13:33,751 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 41: Best Score = 0.9581
+2025-11-27 21:13:35,841 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 42: Best Score = 0.9581
+2025-11-27 21:13:41,160 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 43: Best Score = 0.9581
+2025-11-27 21:13:44,937 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 44: Best Score = 0.9581
+2025-11-27 21:13:46,462 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 45: Best Score = 0.9581
+2025-11-27 21:13:49,021 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 46: Best Score = 0.9581
+2025-11-27 21:13:53,049 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 47: Best Score = 0.9581
+2025-11-27 21:13:54,439 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 48: Best Score = 0.9581
+2025-11-27 21:13:55,785 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 49: Best Score = 0.9581
+2025-11-27 21:13:57,951 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 50: Best Score = 0.9581
+2025-11-27 21:13:58,923 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 51: Best Score = 0.9581
+2025-11-27 21:14:00,186 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 52: Best Score = 0.9581
+2025-11-27 21:14:02,792 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 53: Best Score = 0.9581
+2025-11-27 21:14:03,909 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 54: Best Score = 0.9581
+2025-11-27 21:14:05,252 - HPO_Experiment - INFO - Finished. Best Score: 0.9581
+2025-11-27 21:14:05,255 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | GradientBoosting | IWD_Base ---
+2025-11-27 21:14:05,258 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:14:05,291 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:14:05,294 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:14:14,277 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 1: Best Score = 0.9515
+2025-11-27 21:14:16,311 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 2: Best Score = 0.9515
+2025-11-27 21:14:19,507 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 3: Best Score = 0.9515
+2025-11-27 21:14:19,520 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 4: Best Score = 0.9515
+2025-11-27 21:14:19,535 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 5: Best Score = 0.9515
+2025-11-27 21:14:19,547 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 6: Best Score = 0.9515
+2025-11-27 21:14:19,555 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 7: Best Score = 0.9515
+2025-11-27 21:14:19,567 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 8: Best Score = 0.9515
+2025-11-27 21:14:19,577 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 9: Best Score = 0.9515
+2025-11-27 21:14:19,589 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 10: Best Score = 0.9515
+2025-11-27 21:14:19,592 - HPO_Experiment - INFO - Early stopping triggered.
+2025-11-27 21:14:20,833 - HPO_Experiment - INFO - Finished. Best Score: 0.9515
+2025-11-27 21:14:20,837 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | GradientBoosting | IWD_Fuzzy ---
+2025-11-27 21:14:20,840 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:14:20,868 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:14:20,872 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:14:27,671 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 0: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,682 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 1: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,690 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 2: Diversity=0.20, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,699 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 3: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,708 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 4: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,716 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 5: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,725 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 6: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,732 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 7: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,740 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 8: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,749 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 9: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,757 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 10: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,765 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 11: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,772 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 12: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,780 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 13: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,790 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 14: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,798 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 15: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,806 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 16: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,813 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 17: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,820 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 18: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,827 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 19: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,835 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 20: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,842 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 21: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,849 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 22: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,857 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 23: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,864 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 24: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,872 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 25: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,879 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 26: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,887 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 27: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,894 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 28: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,902 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 29: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,909 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 30: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,917 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 31: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,925 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 32: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,932 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 33: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,941 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 34: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,952 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 35: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,959 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 36: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,967 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 37: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,974 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 38: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:27,982 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 39: Diversity=0.30, New Rho=0.72, Best Score = 0.9366
+2025-11-27 21:14:28,954 - HPO_Experiment - INFO - Finished. Best Score: 0.9366
+2025-11-27 21:14:28,958 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | GradientBoosting | IWD_Requisimule_LS ---
+2025-11-27 21:14:28,960 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:14:28,979 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:14:28,981 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:15:01,174 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 0: Best Score = 0.9428
+2025-11-27 21:15:01,191 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 1: Best Score = 0.9428
+2025-11-27 21:15:01,202 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 2: Best Score = 0.9428
+2025-11-27 21:15:01,213 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 3: Best Score = 0.9428
+2025-11-27 21:15:01,229 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 4: Best Score = 0.9428
+2025-11-27 21:15:01,244 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:15:01,250 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 5: Best Score = 0.9428
+2025-11-27 21:15:38,981 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 6: Best Score = 0.9581
+2025-11-27 21:15:38,995 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 7: Best Score = 0.9581
+2025-11-27 21:15:39,006 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 8: Best Score = 0.9581
+2025-11-27 21:15:39,015 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 9: Best Score = 0.9581
+2025-11-27 21:15:39,023 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 10: Best Score = 0.9581
+2025-11-27 21:15:39,037 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:15:39,045 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 11: Best Score = 0.9581
+2025-11-27 21:16:03,880 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 12: Best Score = 0.9581
+2025-11-27 21:16:03,890 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 13: Best Score = 0.9581
+2025-11-27 21:16:03,898 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 14: Best Score = 0.9581
+2025-11-27 21:16:03,910 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 15: Best Score = 0.9581
+2025-11-27 21:16:03,918 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:16:03,922 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 16: Best Score = 0.9581
+2025-11-27 21:16:04,963 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 17: Best Score = 0.9581
+2025-11-27 21:16:04,973 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 18: Best Score = 0.9581
+2025-11-27 21:16:04,982 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 19: Best Score = 0.9581
+2025-11-27 21:16:04,992 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 20: Best Score = 0.9581
+2025-11-27 21:16:05,002 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:16:05,006 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 21: Best Score = 0.9581
+2025-11-27 21:16:21,027 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 22: Best Score = 0.9581
+2025-11-27 21:16:22,336 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 23: Best Score = 0.9581
+2025-11-27 21:16:22,346 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 24: Best Score = 0.9581
+2025-11-27 21:16:22,361 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 25: Best Score = 0.9581
+2025-11-27 21:16:22,371 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:16:22,374 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 26: Best Score = 0.9581
+2025-11-27 21:16:25,380 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 27: Best Score = 0.9581
+2025-11-27 21:16:25,394 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 28: Best Score = 0.9581
+2025-11-27 21:16:25,407 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 29: Best Score = 0.9581
+2025-11-27 21:16:25,424 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 30: Best Score = 0.9581
+2025-11-27 21:16:25,435 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:16:25,441 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 31: Best Score = 0.9581
+2025-11-27 21:16:30,061 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 32: Best Score = 0.9581
+2025-11-27 21:16:30,072 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 33: Best Score = 0.9581
+2025-11-27 21:16:30,085 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 34: Best Score = 0.9581
+2025-11-27 21:16:30,097 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 35: Best Score = 0.9581
+2025-11-27 21:16:30,107 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:16:30,111 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 36: Best Score = 0.9581
+2025-11-27 21:16:30,120 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 37: Best Score = 0.9581
+2025-11-27 21:16:30,130 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 38: Best Score = 0.9581
+2025-11-27 21:16:30,142 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 39: Best Score = 0.9581
+2025-11-27 21:16:31,501 - HPO_Experiment - INFO - Finished. Best Score: 0.9581
+2025-11-27 21:16:31,504 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | GradientBoosting | IWD_Swarm ---
+2025-11-27 21:16:31,506 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:16:31,525 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:16:31,529 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:16:38,801 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 0: Best Score = 0.9472
+2025-11-27 21:16:39,824 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 1: Best Score = 0.9472
+2025-11-27 21:16:39,830 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 2: Best Score = 0.9472
+2025-11-27 21:16:39,837 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 3: Best Score = 0.9472
+2025-11-27 21:16:39,844 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 4: Best Score = 0.9472
+2025-11-27 21:16:39,850 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 5: Best Score = 0.9472
+2025-11-27 21:16:39,856 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 6: Best Score = 0.9472
+2025-11-27 21:16:39,862 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 7: Best Score = 0.9472
+2025-11-27 21:16:39,870 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 8: Best Score = 0.9472
+2025-11-27 21:16:39,879 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 9: Best Score = 0.9472
+2025-11-27 21:16:39,887 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 10: Best Score = 0.9472
+2025-11-27 21:16:39,897 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 11: Best Score = 0.9472
+2025-11-27 21:16:39,905 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 12: Best Score = 0.9472
+2025-11-27 21:16:39,913 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 13: Best Score = 0.9472
+2025-11-27 21:16:39,922 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 14: Best Score = 0.9472
+2025-11-27 21:16:39,930 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 15: Best Score = 0.9472
+2025-11-27 21:16:39,937 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 16: Best Score = 0.9472
+2025-11-27 21:16:39,945 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 17: Best Score = 0.9472
+2025-11-27 21:16:39,952 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 18: Best Score = 0.9472
+2025-11-27 21:16:39,960 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 19: Best Score = 0.9472
+2025-11-27 21:16:39,967 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 20: Best Score = 0.9472
+2025-11-27 21:16:39,974 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 21: Best Score = 0.9472
+2025-11-27 21:16:39,981 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 22: Best Score = 0.9472
+2025-11-27 21:16:39,989 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 23: Best Score = 0.9472
+2025-11-27 21:16:39,996 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 24: Best Score = 0.9472
+2025-11-27 21:16:40,003 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 25: Best Score = 0.9472
+2025-11-27 21:16:40,009 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 26: Best Score = 0.9472
+2025-11-27 21:16:40,016 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 27: Best Score = 0.9472
+2025-11-27 21:16:40,023 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 28: Best Score = 0.9472
+2025-11-27 21:16:40,031 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 29: Best Score = 0.9472
+2025-11-27 21:16:40,038 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 30: Best Score = 0.9472
+2025-11-27 21:16:40,046 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 31: Best Score = 0.9472
+2025-11-27 21:16:40,054 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 32: Best Score = 0.9472
+2025-11-27 21:16:40,061 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 33: Best Score = 0.9472
+2025-11-27 21:16:40,069 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 34: Best Score = 0.9472
+2025-11-27 21:16:40,076 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 35: Best Score = 0.9472
+2025-11-27 21:16:40,083 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 36: Best Score = 0.9472
+2025-11-27 21:16:40,091 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 37: Best Score = 0.9472
+2025-11-27 21:16:40,097 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 38: Best Score = 0.9472
+2025-11-27 21:16:40,104 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 39: Best Score = 0.9472
+2025-11-27 21:16:41,266 - HPO_Experiment - INFO - Finished. Best Score: 0.9472
+2025-11-27 21:16:41,270 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | GradientBoosting | IWD_HMM ---
+2025-11-27 21:16:41,272 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:16:41,298 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:16:41,303 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:17:01,647 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 0: State=1, Imp=inf, Best Score = 0.9536
+2025-11-27 21:17:04,780 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 1: State=1, Imp=0.0022, Best Score = 0.9558
+2025-11-27 21:17:04,789 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 2: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,798 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 3: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,806 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 4: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,818 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 5: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,826 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 6: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,834 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 7: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,846 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 8: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,858 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 9: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,867 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 10: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,873 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 11: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,879 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 12: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,888 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 13: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,896 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 14: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,903 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 15: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,911 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 16: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,922 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 17: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,930 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 18: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,937 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 19: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,943 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 20: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,949 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 21: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,956 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 22: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,963 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 23: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,970 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 24: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,976 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 25: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,983 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 26: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,990 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 27: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:04,997 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 28: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,004 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 29: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,011 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 30: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,019 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 31: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,027 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 32: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,033 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 33: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,040 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 34: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,048 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 35: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,055 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 36: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,062 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 37: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,076 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 38: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:05,088 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 39: State=0, Imp=0.0000, Best Score = 0.9558
+2025-11-27 21:17:06,347 - HPO_Experiment - INFO - Finished. Best Score: 0.9558
+2025-11-27 21:17:06,349 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | LinearModel | RandomSearch ---
+2025-11-27 21:17:06,352 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:17:06,379 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:17:06,383 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:17:07,809 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 1: Best Score = 0.9734
+2025-11-27 21:17:07,848 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 2: Best Score = 0.9734
+2025-11-27 21:17:07,881 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 3: Best Score = 0.9734
+2025-11-27 21:17:07,914 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 4: Best Score = 0.9734
+2025-11-27 21:17:07,917 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 5: Best Score = 0.9734
+2025-11-27 21:17:07,921 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 6: Best Score = 0.9734
+2025-11-27 21:17:07,925 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 7: Best Score = 0.9734
+2025-11-27 21:17:07,966 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 8: Best Score = 0.9734
+2025-11-27 21:17:07,970 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 9: Best Score = 0.9734
+2025-11-27 21:17:07,973 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 10: Best Score = 0.9734
+2025-11-27 21:17:07,976 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 11: Best Score = 0.9734
+2025-11-27 21:17:08,013 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 12: Best Score = 0.9736
+2025-11-27 21:17:08,018 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 13: Best Score = 0.9736
+2025-11-27 21:17:08,023 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 14: Best Score = 0.9736
+2025-11-27 21:17:08,027 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 15: Best Score = 0.9736
+2025-11-27 21:17:08,032 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 16: Best Score = 0.9736
+2025-11-27 21:17:08,037 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 17: Best Score = 0.9736
+2025-11-27 21:17:08,094 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 18: Best Score = 0.9736
+2025-11-27 21:17:08,100 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 19: Best Score = 0.9736
+2025-11-27 21:17:08,105 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 20: Best Score = 0.9736
+2025-11-27 21:17:08,109 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 21: Best Score = 0.9736
+2025-11-27 21:17:08,116 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 22: Best Score = 0.9736
+2025-11-27 21:17:08,121 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 23: Best Score = 0.9736
+2025-11-27 21:17:08,125 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 24: Best Score = 0.9736
+2025-11-27 21:17:08,131 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 25: Best Score = 0.9736
+2025-11-27 21:17:08,136 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 26: Best Score = 0.9736
+2025-11-27 21:17:08,140 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 27: Best Score = 0.9736
+2025-11-27 21:17:08,185 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 28: Best Score = 0.9736
+2025-11-27 21:17:08,189 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 29: Best Score = 0.9736
+2025-11-27 21:17:08,192 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 30: Best Score = 0.9736
+2025-11-27 21:17:08,195 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 31: Best Score = 0.9736
+2025-11-27 21:17:08,198 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 32: Best Score = 0.9736
+2025-11-27 21:17:08,201 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 33: Best Score = 0.9736
+2025-11-27 21:17:08,204 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 34: Best Score = 0.9736
+2025-11-27 21:17:08,209 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 35: Best Score = 0.9736
+2025-11-27 21:17:08,212 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 36: Best Score = 0.9736
+2025-11-27 21:17:08,215 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 37: Best Score = 0.9736
+2025-11-27 21:17:08,218 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 38: Best Score = 0.9736
+2025-11-27 21:17:08,221 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 39: Best Score = 0.9736
+2025-11-27 21:17:08,224 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 40: Best Score = 0.9736
+2025-11-27 21:17:09,421 - HPO_Experiment - INFO - Finished. Best Score: 0.9736
+2025-11-27 21:17:09,428 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | LinearModel | GridSearch ---
+2025-11-27 21:17:09,431 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:17:09,452 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:17:09,455 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:17:11,240 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 1: Best Score = 0.9603
+2025-11-27 21:17:11,321 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 2: Best Score = 0.9647
+2025-11-27 21:17:11,395 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 3: Best Score = 0.9647
+2025-11-27 21:17:11,457 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 4: Best Score = 0.9647
+2025-11-27 21:17:11,512 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 5: Best Score = 0.9647
+2025-11-27 21:17:11,574 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 6: Best Score = 0.9736
+2025-11-27 21:17:11,651 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 7: Best Score = 0.9736
+2025-11-27 21:17:11,723 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 8: Best Score = 0.9736
+2025-11-27 21:17:13,073 - HPO_Experiment - INFO - Finished. Best Score: 0.9736
+2025-11-27 21:17:13,076 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | LinearModel | IWD_Base ---
+2025-11-27 21:17:13,078 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:17:13,097 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:17:13,099 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:17:14,705 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 1: Best Score = 0.9734
+2025-11-27 21:17:14,755 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 2: Best Score = 0.9734
+2025-11-27 21:17:14,761 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 3: Best Score = 0.9734
+2025-11-27 21:17:14,773 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 4: Best Score = 0.9734
+2025-11-27 21:17:14,780 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 5: Best Score = 0.9734
+2025-11-27 21:17:14,790 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 6: Best Score = 0.9734
+2025-11-27 21:17:14,798 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 7: Best Score = 0.9734
+2025-11-27 21:17:14,807 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 8: Best Score = 0.9734
+2025-11-27 21:17:14,815 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 9: Best Score = 0.9734
+2025-11-27 21:17:14,827 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 10: Best Score = 0.9734
+2025-11-27 21:17:14,833 - HPO_Experiment - INFO - Early stopping triggered.
+2025-11-27 21:17:16,058 - HPO_Experiment - INFO - Finished. Best Score: 0.9734
+2025-11-27 21:17:16,063 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | LinearModel | IWD_Fuzzy ---
+2025-11-27 21:17:16,065 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:17:16,088 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:17:16,092 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:17:17,717 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 0: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,724 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 1: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,734 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 2: Diversity=0.30, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,744 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 3: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,750 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 4: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,758 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 5: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,764 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 6: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,771 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 7: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,779 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 8: Diversity=0.30, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,786 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 9: Diversity=0.30, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,794 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 10: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,801 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 11: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,808 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 12: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,815 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 13: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,823 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 14: Diversity=0.30, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,829 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 15: Diversity=0.30, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,836 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 16: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,845 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 17: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,849 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 18: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,854 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 19: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,859 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 20: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,865 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 21: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,870 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 22: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,876 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 23: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,881 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 24: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,887 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 25: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,893 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 26: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,898 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 27: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,903 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 28: Diversity=0.30, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,909 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 29: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,914 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 30: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,918 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 31: Diversity=0.30, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,924 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 32: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,929 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 33: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,935 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 34: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,940 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 35: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,945 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 36: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,949 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 37: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,954 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 38: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:17,958 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 39: Diversity=0.40, New Rho=0.72, Best Score = 0.9736
+2025-11-27 21:17:19,025 - HPO_Experiment - INFO - Finished. Best Score: 0.9736
+2025-11-27 21:17:19,027 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | LinearModel | IWD_Requisimule_LS ---
+2025-11-27 21:17:19,029 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:17:19,049 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:17:19,051 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:17:20,564 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 0: Best Score = 0.9736
+2025-11-27 21:17:20,571 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 1: Best Score = 0.9736
+2025-11-27 21:17:20,580 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 2: Best Score = 0.9736
+2025-11-27 21:17:20,589 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 3: Best Score = 0.9736
+2025-11-27 21:17:20,598 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 4: Best Score = 0.9736
+2025-11-27 21:17:20,604 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:20,609 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 5: Best Score = 0.9736
+2025-11-27 21:17:20,616 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 6: Best Score = 0.9736
+2025-11-27 21:17:20,624 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 7: Best Score = 0.9736
+2025-11-27 21:17:20,635 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 8: Best Score = 0.9736
+2025-11-27 21:17:20,643 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 9: Best Score = 0.9736
+2025-11-27 21:17:20,649 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:20,654 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 10: Best Score = 0.9736
+2025-11-27 21:17:20,660 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 11: Best Score = 0.9736
+2025-11-27 21:17:20,668 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 12: Best Score = 0.9736
+2025-11-27 21:17:20,674 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 13: Best Score = 0.9736
+2025-11-27 21:17:20,681 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 14: Best Score = 0.9736
+2025-11-27 21:17:20,686 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:20,693 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 15: Best Score = 0.9736
+2025-11-27 21:17:20,766 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 16: Best Score = 0.9736
+2025-11-27 21:17:20,773 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 17: Best Score = 0.9736
+2025-11-27 21:17:20,783 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 18: Best Score = 0.9736
+2025-11-27 21:17:20,792 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 19: Best Score = 0.9736
+2025-11-27 21:17:20,799 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:20,805 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 20: Best Score = 0.9736
+2025-11-27 21:17:20,812 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 21: Best Score = 0.9736
+2025-11-27 21:17:20,819 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 22: Best Score = 0.9736
+2025-11-27 21:17:20,827 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 23: Best Score = 0.9736
+2025-11-27 21:17:20,834 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 24: Best Score = 0.9736
+2025-11-27 21:17:20,841 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:20,846 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 25: Best Score = 0.9736
+2025-11-27 21:17:20,853 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 26: Best Score = 0.9736
+2025-11-27 21:17:20,861 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 27: Best Score = 0.9736
+2025-11-27 21:17:20,871 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 28: Best Score = 0.9736
+2025-11-27 21:17:20,879 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 29: Best Score = 0.9736
+2025-11-27 21:17:20,887 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:20,893 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 30: Best Score = 0.9736
+2025-11-27 21:17:20,901 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 31: Best Score = 0.9736
+2025-11-27 21:17:20,909 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 32: Best Score = 0.9736
+2025-11-27 21:17:20,917 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 33: Best Score = 0.9736
+2025-11-27 21:17:20,923 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 34: Best Score = 0.9736
+2025-11-27 21:17:20,931 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:20,936 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 35: Best Score = 0.9736
+2025-11-27 21:17:20,944 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 36: Best Score = 0.9736
+2025-11-27 21:17:20,953 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 37: Best Score = 0.9736
+2025-11-27 21:17:20,960 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 38: Best Score = 0.9736
+2025-11-27 21:17:20,968 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 39: Best Score = 0.9736
+2025-11-27 21:17:22,180 - HPO_Experiment - INFO - Finished. Best Score: 0.9736
+2025-11-27 21:17:22,184 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | LinearModel | IWD_Swarm ---
+2025-11-27 21:17:22,187 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:17:22,208 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:17:22,210 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:17:23,746 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 0: Best Score = 0.9734
+2025-11-27 21:17:23,755 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 1: Best Score = 0.9734
+2025-11-27 21:17:23,766 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 2: Best Score = 0.9734
+2025-11-27 21:17:23,772 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 3: Best Score = 0.9734
+2025-11-27 21:17:23,779 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 4: Best Score = 0.9734
+2025-11-27 21:17:23,787 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 5: Best Score = 0.9734
+2025-11-27 21:17:23,792 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 6: Best Score = 0.9734
+2025-11-27 21:17:23,799 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 7: Best Score = 0.9734
+2025-11-27 21:17:23,807 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 8: Best Score = 0.9734
+2025-11-27 21:17:23,815 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 9: Best Score = 0.9734
+2025-11-27 21:17:23,825 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 10: Best Score = 0.9734
+2025-11-27 21:17:23,834 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 11: Best Score = 0.9734
+2025-11-27 21:17:23,844 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 12: Best Score = 0.9734
+2025-11-27 21:17:23,852 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 13: Best Score = 0.9734
+2025-11-27 21:17:23,864 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 14: Best Score = 0.9734
+2025-11-27 21:17:23,872 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 15: Best Score = 0.9734
+2025-11-27 21:17:23,878 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 16: Best Score = 0.9734
+2025-11-27 21:17:23,885 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 17: Best Score = 0.9734
+2025-11-27 21:17:23,894 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 18: Best Score = 0.9734
+2025-11-27 21:17:23,903 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 19: Best Score = 0.9734
+2025-11-27 21:17:23,910 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 20: Best Score = 0.9734
+2025-11-27 21:17:23,917 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 21: Best Score = 0.9734
+2025-11-27 21:17:23,923 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 22: Best Score = 0.9734
+2025-11-27 21:17:23,930 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 23: Best Score = 0.9734
+2025-11-27 21:17:23,936 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 24: Best Score = 0.9734
+2025-11-27 21:17:23,943 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 25: Best Score = 0.9734
+2025-11-27 21:17:23,949 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 26: Best Score = 0.9734
+2025-11-27 21:17:23,953 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 27: Best Score = 0.9734
+2025-11-27 21:17:23,959 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 28: Best Score = 0.9734
+2025-11-27 21:17:23,967 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 29: Best Score = 0.9734
+2025-11-27 21:17:23,972 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 30: Best Score = 0.9734
+2025-11-27 21:17:23,979 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 31: Best Score = 0.9734
+2025-11-27 21:17:23,985 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 32: Best Score = 0.9734
+2025-11-27 21:17:23,992 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 33: Best Score = 0.9734
+2025-11-27 21:17:24,000 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 34: Best Score = 0.9734
+2025-11-27 21:17:24,009 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 35: Best Score = 0.9734
+2025-11-27 21:17:24,017 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 36: Best Score = 0.9734
+2025-11-27 21:17:24,025 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 37: Best Score = 0.9734
+2025-11-27 21:17:24,034 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 38: Best Score = 0.9734
+2025-11-27 21:17:24,044 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 39: Best Score = 0.9734
+2025-11-27 21:17:25,296 - HPO_Experiment - INFO - Finished. Best Score: 0.9734
+2025-11-27 21:17:25,302 - HPO_Experiment - INFO - --- Starting Experiment: BreastCancer | LinearModel | IWD_HMM ---
+2025-11-27 21:17:25,307 - HPO_Experiment - INFO - Loading dataset: BreastCancer
+2025-11-27 21:17:25,343 - HPO_Experiment - INFO - Dataset shapes: X_train=(455, 30), y_train=(455,), X_test=(114, 30), y_test=(114,)
+2025-11-27 21:17:25,349 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:17:27,656 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 0: State=1, Imp=inf, Best Score = 0.9734
+2025-11-27 21:17:27,718 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 1: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,723 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 2: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,733 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 3: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,742 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 4: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,752 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 5: State=0, Imp=-0.0087, Best Score = 0.9734
+2025-11-27 21:17:27,760 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 6: State=0, Imp=0.0087, Best Score = 0.9734
+2025-11-27 21:17:27,768 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 7: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,778 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 8: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,784 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 9: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,790 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 10: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,795 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 11: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,800 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 12: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,805 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 13: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,810 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 14: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,814 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 15: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,819 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 16: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,824 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 17: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,831 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 18: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,836 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 19: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,846 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 20: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,854 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 21: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,862 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 22: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,869 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 23: State=0, Imp=-0.0087, Best Score = 0.9734
+2025-11-27 21:17:27,877 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 24: State=0, Imp=0.0087, Best Score = 0.9734
+2025-11-27 21:17:27,882 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 25: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,888 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 26: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,893 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 27: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,898 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 28: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,904 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 29: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,909 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 30: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,914 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 31: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,921 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 32: State=0, Imp=-0.0108, Best Score = 0.9734
+2025-11-27 21:17:27,926 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 33: State=0, Imp=0.0108, Best Score = 0.9734
+2025-11-27 21:17:27,931 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 34: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,936 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 35: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,941 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 36: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,947 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 37: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,953 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 38: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:27,957 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 39: State=0, Imp=0.0000, Best Score = 0.9734
+2025-11-27 21:17:29,125 - HPO_Experiment - INFO - Finished. Best Score: 0.9734
+2025-11-27 21:17:29,128 - HPO_Experiment - INFO - --- Starting Experiment: Wine | SVM | RandomSearch ---
+2025-11-27 21:17:29,131 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:17:29,140 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:17:29,142 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:17:30,598 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 1: Best Score = 0.5371
+2025-11-27 21:17:30,633 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 2: Best Score = 0.9649
+2025-11-27 21:17:30,696 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 3: Best Score = 0.9649
+2025-11-27 21:17:30,736 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 4: Best Score = 0.9649
+2025-11-27 21:17:30,786 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 5: Best Score = 0.9649
+2025-11-27 21:17:30,792 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 6: Best Score = 0.9649
+2025-11-27 21:17:30,853 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 7: Best Score = 0.9649
+2025-11-27 21:17:30,902 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 8: Best Score = 0.9649
+2025-11-27 21:17:30,946 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 9: Best Score = 0.9791
+2025-11-27 21:17:30,993 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 10: Best Score = 0.9791
+2025-11-27 21:17:31,043 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 11: Best Score = 0.9791
+2025-11-27 21:17:31,086 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 12: Best Score = 0.9791
+2025-11-27 21:17:31,090 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 13: Best Score = 0.9791
+2025-11-27 21:17:31,149 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 14: Best Score = 0.9791
+2025-11-27 21:17:31,193 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 15: Best Score = 0.9791
+2025-11-27 21:17:31,236 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 16: Best Score = 0.9791
+2025-11-27 21:17:31,241 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 17: Best Score = 0.9791
+2025-11-27 21:17:31,301 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 18: Best Score = 0.9791
+2025-11-27 21:17:31,361 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 19: Best Score = 0.9791
+2025-11-27 21:17:31,413 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 20: Best Score = 0.9791
+2025-11-27 21:17:31,465 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 21: Best Score = 0.9791
+2025-11-27 21:17:31,515 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 22: Best Score = 0.9791
+2025-11-27 21:17:31,564 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 23: Best Score = 0.9791
+2025-11-27 21:17:31,571 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 24: Best Score = 0.9791
+2025-11-27 21:17:31,575 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 25: Best Score = 0.9791
+2025-11-27 21:17:31,631 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 26: Best Score = 0.9791
+2025-11-27 21:17:31,636 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 27: Best Score = 0.9791
+2025-11-27 21:17:31,697 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 28: Best Score = 0.9791
+2025-11-27 21:17:31,741 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 29: Best Score = 0.9791
+2025-11-27 21:17:31,790 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 30: Best Score = 0.9791
+2025-11-27 21:17:31,842 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 31: Best Score = 0.9791
+2025-11-27 21:17:31,886 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 32: Best Score = 0.9791
+2025-11-27 21:17:31,890 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 33: Best Score = 0.9791
+2025-11-27 21:17:31,895 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 34: Best Score = 0.9791
+2025-11-27 21:17:31,936 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 35: Best Score = 0.9791
+2025-11-27 21:17:31,940 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 36: Best Score = 0.9791
+2025-11-27 21:17:31,943 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 37: Best Score = 0.9791
+2025-11-27 21:17:31,989 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 38: Best Score = 0.9791
+2025-11-27 21:17:32,036 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 39: Best Score = 0.9791
+2025-11-27 21:17:32,040 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 40: Best Score = 0.9791
+2025-11-27 21:17:33,251 - HPO_Experiment - INFO - Finished. Best Score: 0.9791
+2025-11-27 21:17:33,254 - HPO_Experiment - INFO - --- Starting Experiment: Wine | SVM | GridSearch ---
+2025-11-27 21:17:33,257 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:17:33,266 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:17:33,268 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:17:34,747 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 1: Best Score = 0.9717
+2025-11-27 21:17:34,796 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 2: Best Score = 0.9717
+2025-11-27 21:17:34,839 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 3: Best Score = 0.9717
+2025-11-27 21:17:34,892 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 4: Best Score = 0.9717
+2025-11-27 21:17:34,938 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 5: Best Score = 0.9717
+2025-11-27 21:17:34,985 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 6: Best Score = 0.9717
+2025-11-27 21:17:35,036 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 7: Best Score = 0.9717
+2025-11-27 21:17:35,093 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 8: Best Score = 0.9717
+2025-11-27 21:17:35,141 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 9: Best Score = 0.9717
+2025-11-27 21:17:35,190 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 10: Best Score = 0.9717
+2025-11-27 21:17:35,239 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 11: Best Score = 0.9717
+2025-11-27 21:17:35,303 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 12: Best Score = 0.9717
+2025-11-27 21:17:35,351 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 13: Best Score = 0.9717
+2025-11-27 21:17:35,397 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 14: Best Score = 0.9717
+2025-11-27 21:17:35,450 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 15: Best Score = 0.9717
+2025-11-27 21:17:35,507 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 16: Best Score = 0.9790
+2025-11-27 21:17:35,579 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 17: Best Score = 0.9790
+2025-11-27 21:17:35,631 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 18: Best Score = 0.9790
+2025-11-27 21:17:35,679 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 19: Best Score = 0.9790
+2025-11-27 21:17:35,724 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 20: Best Score = 0.9790
+2025-11-27 21:17:35,772 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 21: Best Score = 0.9790
+2025-11-27 21:17:35,819 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 22: Best Score = 0.9790
+2025-11-27 21:17:35,864 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 23: Best Score = 0.9790
+2025-11-27 21:17:35,910 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 24: Best Score = 0.9790
+2025-11-27 21:17:35,957 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 25: Best Score = 0.9790
+2025-11-27 21:17:36,007 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 26: Best Score = 0.9790
+2025-11-27 21:17:36,050 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 27: Best Score = 0.9790
+2025-11-27 21:17:36,104 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 28: Best Score = 0.9790
+2025-11-27 21:17:36,152 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 29: Best Score = 0.9790
+2025-11-27 21:17:36,200 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 30: Best Score = 0.9790
+2025-11-27 21:17:36,249 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 31: Best Score = 0.9790
+2025-11-27 21:17:36,293 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 32: Best Score = 0.9790
+2025-11-27 21:17:36,341 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 33: Best Score = 0.9790
+2025-11-27 21:17:36,384 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 34: Best Score = 0.9790
+2025-11-27 21:17:36,426 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 35: Best Score = 0.9790
+2025-11-27 21:17:36,473 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 36: Best Score = 0.9791
+2025-11-27 21:17:36,513 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 37: Best Score = 0.9791
+2025-11-27 21:17:36,554 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 38: Best Score = 0.9791
+2025-11-27 21:17:36,600 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 39: Best Score = 0.9791
+2025-11-27 21:17:36,654 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 40: Best Score = 0.9791
+2025-11-27 21:17:36,695 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 41: Best Score = 0.9791
+2025-11-27 21:17:36,738 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 42: Best Score = 0.9791
+2025-11-27 21:17:36,775 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 43: Best Score = 0.9791
+2025-11-27 21:17:36,821 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 44: Best Score = 0.9791
+2025-11-27 21:17:36,868 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 45: Best Score = 0.9791
+2025-11-27 21:17:36,923 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 46: Best Score = 0.9791
+2025-11-27 21:17:36,976 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 47: Best Score = 0.9791
+2025-11-27 21:17:37,019 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 48: Best Score = 0.9791
+2025-11-27 21:17:37,069 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 49: Best Score = 0.9791
+2025-11-27 21:17:37,126 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 50: Best Score = 0.9791
+2025-11-27 21:17:37,183 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 51: Best Score = 0.9791
+2025-11-27 21:17:37,234 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 52: Best Score = 0.9791
+2025-11-27 21:17:37,275 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 53: Best Score = 0.9791
+2025-11-27 21:17:37,317 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 54: Best Score = 0.9791
+2025-11-27 21:17:37,365 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 55: Best Score = 0.9791
+2025-11-27 21:17:37,416 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 56: Best Score = 0.9791
+2025-11-27 21:17:37,462 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 57: Best Score = 0.9791
+2025-11-27 21:17:37,513 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 58: Best Score = 0.9791
+2025-11-27 21:17:37,560 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 59: Best Score = 0.9791
+2025-11-27 21:17:37,607 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 60: Best Score = 0.9791
+2025-11-27 21:17:37,651 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 61: Best Score = 0.9791
+2025-11-27 21:17:37,715 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 62: Best Score = 0.9791
+2025-11-27 21:17:37,764 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 63: Best Score = 0.9791
+2025-11-27 21:17:37,817 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 64: Best Score = 0.9791
+2025-11-27 21:17:37,862 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 65: Best Score = 0.9791
+2025-11-27 21:17:37,904 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 66: Best Score = 0.9791
+2025-11-27 21:17:37,946 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 67: Best Score = 0.9791
+2025-11-27 21:17:37,988 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 68: Best Score = 0.9791
+2025-11-27 21:17:38,030 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 69: Best Score = 0.9791
+2025-11-27 21:17:38,091 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 70: Best Score = 0.9791
+2025-11-27 21:17:38,161 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 71: Best Score = 0.9791
+2025-11-27 21:17:38,219 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 72: Best Score = 0.9791
+2025-11-27 21:17:38,267 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 73: Best Score = 0.9791
+2025-11-27 21:17:38,325 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 74: Best Score = 0.9791
+2025-11-27 21:17:38,388 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 75: Best Score = 0.9791
+2025-11-27 21:17:39,667 - HPO_Experiment - INFO - Finished. Best Score: 0.9791
+2025-11-27 21:17:39,669 - HPO_Experiment - INFO - --- Starting Experiment: Wine | SVM | IWD_Base ---
+2025-11-27 21:17:39,671 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:17:39,679 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:17:39,681 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:17:41,820 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 1: Best Score = 0.9504
+2025-11-27 21:17:41,871 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 2: Best Score = 0.9504
+2025-11-27 21:17:41,955 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 3: Best Score = 0.9717
+2025-11-27 21:17:41,963 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 4: Best Score = 0.9717
+2025-11-27 21:17:41,972 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 5: Best Score = 0.9717
+2025-11-27 21:17:41,982 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 6: Best Score = 0.9717
+2025-11-27 21:17:41,993 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 7: Best Score = 0.9717
+2025-11-27 21:17:42,004 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 8: Best Score = 0.9717
+2025-11-27 21:17:42,016 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 9: Best Score = 0.9717
+2025-11-27 21:17:42,031 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 10: Best Score = 0.9717
+2025-11-27 21:17:42,046 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 11: Best Score = 0.9717
+2025-11-27 21:17:42,058 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 12: Best Score = 0.9717
+2025-11-27 21:17:42,066 - HPO_Experiment - INFO - Early stopping triggered.
+2025-11-27 21:17:43,372 - HPO_Experiment - INFO - Finished. Best Score: 0.9717
+2025-11-27 21:17:43,378 - HPO_Experiment - INFO - --- Starting Experiment: Wine | SVM | IWD_Fuzzy ---
+2025-11-27 21:17:43,379 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:17:43,393 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:17:43,395 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:17:44,951 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 0: Diversity=0.70, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,035 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 1: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,087 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 2: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,095 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 3: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,106 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 4: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,116 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 5: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,125 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 6: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,133 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 7: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,141 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 8: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,149 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 9: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,156 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 10: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,163 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 11: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,170 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 12: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,178 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 13: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,189 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 14: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,196 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 15: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,203 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 16: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,212 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 17: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,220 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 18: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,230 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 19: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,239 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 20: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,247 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 21: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,257 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 22: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,270 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 23: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,278 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 24: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,287 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 25: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,298 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 26: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,309 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 27: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,321 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 28: Diversity=0.30, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,331 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 29: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,340 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 30: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,351 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 31: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,359 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 32: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,366 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 33: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,374 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 34: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,383 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 35: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,391 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 36: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,398 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 37: Diversity=0.50, New Rho=0.90, Best Score = 0.9717
+2025-11-27 21:17:45,406 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 38: Diversity=0.30, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:45,414 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 39: Diversity=0.40, New Rho=0.72, Best Score = 0.9717
+2025-11-27 21:17:46,728 - HPO_Experiment - INFO - Finished. Best Score: 0.9717
+2025-11-27 21:17:46,731 - HPO_Experiment - INFO - --- Starting Experiment: Wine | SVM | IWD_Requisimule_LS ---
+2025-11-27 21:17:46,734 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:17:46,743 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:17:46,746 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:17:49,182 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 0: Best Score = 0.9717
+2025-11-27 21:17:49,189 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 1: Best Score = 0.9717
+2025-11-27 21:17:49,197 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 2: Best Score = 0.9717
+2025-11-27 21:17:49,205 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 3: Best Score = 0.9717
+2025-11-27 21:17:49,213 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 4: Best Score = 0.9717
+2025-11-27 21:17:49,221 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:49,226 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 5: Best Score = 0.9717
+2025-11-27 21:17:50,094 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 6: Best Score = 0.9791
+2025-11-27 21:17:50,295 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 7: Best Score = 0.9791
+2025-11-27 21:17:50,311 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 8: Best Score = 0.9791
+2025-11-27 21:17:50,323 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 9: Best Score = 0.9791
+2025-11-27 21:17:50,334 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 10: Best Score = 0.9791
+2025-11-27 21:17:50,344 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:50,349 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 11: Best Score = 0.9791
+2025-11-27 21:17:50,583 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 12: Best Score = 0.9791
+2025-11-27 21:17:50,697 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 13: Best Score = 0.9791
+2025-11-27 21:17:50,706 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 14: Best Score = 0.9791
+2025-11-27 21:17:50,719 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 15: Best Score = 0.9791
+2025-11-27 21:17:50,730 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:50,735 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 16: Best Score = 0.9791
+2025-11-27 21:17:50,889 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 17: Best Score = 0.9791
+2025-11-27 21:17:50,905 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 18: Best Score = 0.9791
+2025-11-27 21:17:50,921 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 19: Best Score = 0.9791
+2025-11-27 21:17:50,936 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 20: Best Score = 0.9791
+2025-11-27 21:17:50,944 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:50,948 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 21: Best Score = 0.9791
+2025-11-27 21:17:50,957 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 22: Best Score = 0.9791
+2025-11-27 21:17:50,965 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 23: Best Score = 0.9791
+2025-11-27 21:17:50,975 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 24: Best Score = 0.9791
+2025-11-27 21:17:50,981 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 25: Best Score = 0.9791
+2025-11-27 21:17:50,990 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:50,997 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 26: Best Score = 0.9791
+2025-11-27 21:17:51,005 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 27: Best Score = 0.9791
+2025-11-27 21:17:51,016 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 28: Best Score = 0.9791
+2025-11-27 21:17:51,100 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 29: Best Score = 0.9791
+2025-11-27 21:17:51,111 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 30: Best Score = 0.9791
+2025-11-27 21:17:51,122 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:51,128 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 31: Best Score = 0.9791
+2025-11-27 21:17:51,184 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 32: Best Score = 0.9791
+2025-11-27 21:17:51,196 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 33: Best Score = 0.9791
+2025-11-27 21:17:51,207 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 34: Best Score = 0.9791
+2025-11-27 21:17:51,233 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 35: Best Score = 0.9791
+2025-11-27 21:17:51,251 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:17:51,260 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 36: Best Score = 0.9791
+2025-11-27 21:17:51,270 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 37: Best Score = 0.9791
+2025-11-27 21:17:51,281 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 38: Best Score = 0.9791
+2025-11-27 21:17:51,292 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 39: Best Score = 0.9791
+2025-11-27 21:17:52,608 - HPO_Experiment - INFO - Finished. Best Score: 0.9791
+2025-11-27 21:17:52,615 - HPO_Experiment - INFO - --- Starting Experiment: Wine | SVM | IWD_Swarm ---
+2025-11-27 21:17:52,620 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:17:52,633 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:17:52,638 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:17:55,261 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 0: Best Score = 0.9790
+2025-11-27 21:17:55,339 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 1: Best Score = 0.9790
+2025-11-27 21:17:55,346 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 2: Best Score = 0.9790
+2025-11-27 21:17:55,353 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 3: Best Score = 0.9790
+2025-11-27 21:17:55,359 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 4: Best Score = 0.9790
+2025-11-27 21:17:55,365 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 5: Best Score = 0.9790
+2025-11-27 21:17:55,372 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 6: Best Score = 0.9790
+2025-11-27 21:17:55,378 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 7: Best Score = 0.9790
+2025-11-27 21:17:55,384 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 8: Best Score = 0.9790
+2025-11-27 21:17:55,390 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 9: Best Score = 0.9790
+2025-11-27 21:17:55,397 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 10: Best Score = 0.9790
+2025-11-27 21:17:55,404 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 11: Best Score = 0.9790
+2025-11-27 21:17:55,410 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 12: Best Score = 0.9790
+2025-11-27 21:17:55,416 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 13: Best Score = 0.9790
+2025-11-27 21:17:55,422 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 14: Best Score = 0.9790
+2025-11-27 21:17:55,429 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 15: Best Score = 0.9790
+2025-11-27 21:17:55,434 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 16: Best Score = 0.9790
+2025-11-27 21:17:55,440 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 17: Best Score = 0.9790
+2025-11-27 21:17:55,446 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 18: Best Score = 0.9790
+2025-11-27 21:17:55,451 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 19: Best Score = 0.9790
+2025-11-27 21:17:55,456 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 20: Best Score = 0.9790
+2025-11-27 21:17:55,462 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 21: Best Score = 0.9790
+2025-11-27 21:17:55,468 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 22: Best Score = 0.9790
+2025-11-27 21:17:55,474 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 23: Best Score = 0.9790
+2025-11-27 21:17:55,480 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 24: Best Score = 0.9790
+2025-11-27 21:17:55,486 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 25: Best Score = 0.9790
+2025-11-27 21:17:55,492 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 26: Best Score = 0.9790
+2025-11-27 21:17:55,498 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 27: Best Score = 0.9790
+2025-11-27 21:17:55,504 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 28: Best Score = 0.9790
+2025-11-27 21:17:55,510 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 29: Best Score = 0.9790
+2025-11-27 21:17:55,517 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 30: Best Score = 0.9790
+2025-11-27 21:17:55,525 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 31: Best Score = 0.9790
+2025-11-27 21:17:55,531 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 32: Best Score = 0.9790
+2025-11-27 21:17:55,537 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 33: Best Score = 0.9790
+2025-11-27 21:17:55,544 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 34: Best Score = 0.9790
+2025-11-27 21:17:55,551 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 35: Best Score = 0.9790
+2025-11-27 21:17:55,557 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 36: Best Score = 0.9790
+2025-11-27 21:17:55,564 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 37: Best Score = 0.9790
+2025-11-27 21:17:55,571 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 38: Best Score = 0.9790
+2025-11-27 21:17:55,580 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 39: Best Score = 0.9790
+2025-11-27 21:17:56,807 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+2025-11-27 21:17:56,810 - HPO_Experiment - INFO - --- Starting Experiment: Wine | SVM | IWD_HMM ---
+2025-11-27 21:17:56,813 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:17:56,823 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:17:56,825 - HPO_Experiment - DEBUG - Graph built with 3 layers corresponding to parameters: ['C', 'gamma', 'kernel']
+2025-11-27 21:17:58,648 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 0: State=1, Imp=inf, Best Score = 0.9717
+2025-11-27 21:17:58,806 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 1: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:58,855 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 2: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:58,904 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 3: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:58,958 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 4: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:58,977 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 5: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:58,992 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 6: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,001 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 7: State=0, Imp=-0.0213, Best Score = 0.9717
+2025-11-27 21:17:59,007 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 8: State=0, Imp=0.0213, Best Score = 0.9717
+2025-11-27 21:17:59,014 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 9: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,021 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 10: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,027 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 11: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,034 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 12: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,043 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 13: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,050 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 14: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,057 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 15: State=0, Imp=-0.0213, Best Score = 0.9717
+2025-11-27 21:17:59,064 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 16: State=0, Imp=0.0213, Best Score = 0.9717
+2025-11-27 21:17:59,070 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 17: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,077 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 18: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,083 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 19: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,089 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 20: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,096 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 21: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,102 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 22: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,113 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 23: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,123 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 24: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,131 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 25: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,138 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 26: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,148 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 27: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,156 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 28: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,165 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 29: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,180 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 30: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,188 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 31: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,194 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 32: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,200 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 33: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,206 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 34: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,213 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 35: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,220 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 36: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,228 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 37: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,235 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 38: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:17:59,243 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 39: State=0, Imp=0.0000, Best Score = 0.9717
+2025-11-27 21:18:00,744 - HPO_Experiment - INFO - Finished. Best Score: 0.9717
+2025-11-27 21:18:00,751 - HPO_Experiment - INFO - --- Starting Experiment: Wine | GradientBoosting | RandomSearch ---
+2025-11-27 21:18:00,756 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:18:00,769 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:18:00,773 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:18:02,965 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 1: Best Score = 0.9500
+2025-11-27 21:18:04,032 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 2: Best Score = 0.9500
+2025-11-27 21:18:05,219 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 3: Best Score = 0.9572
+2025-11-27 21:18:09,446 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 4: Best Score = 0.9572
+2025-11-27 21:18:10,810 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 5: Best Score = 0.9572
+2025-11-27 21:18:13,900 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 6: Best Score = 0.9572
+2025-11-27 21:18:16,091 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 7: Best Score = 0.9572
+2025-11-27 21:18:17,155 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 8: Best Score = 0.9572
+2025-11-27 21:18:18,972 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 9: Best Score = 0.9572
+2025-11-27 21:18:25,219 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 10: Best Score = 0.9572
+2025-11-27 21:18:27,233 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 11: Best Score = 0.9572
+2025-11-27 21:18:28,992 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 12: Best Score = 0.9572
+2025-11-27 21:18:28,998 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 13: Best Score = 0.9572
+2025-11-27 21:18:30,402 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 14: Best Score = 0.9572
+2025-11-27 21:18:31,935 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 15: Best Score = 0.9572
+2025-11-27 21:18:31,939 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 16: Best Score = 0.9572
+2025-11-27 21:18:32,863 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 17: Best Score = 0.9572
+2025-11-27 21:18:34,350 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 18: Best Score = 0.9572
+2025-11-27 21:18:41,711 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 19: Best Score = 0.9572
+2025-11-27 21:18:42,533 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 20: Best Score = 0.9572
+2025-11-27 21:18:43,527 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 21: Best Score = 0.9572
+2025-11-27 21:18:43,532 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 22: Best Score = 0.9572
+2025-11-27 21:18:44,499 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 23: Best Score = 0.9572
+2025-11-27 21:18:44,503 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 24: Best Score = 0.9572
+2025-11-27 21:18:44,508 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 25: Best Score = 0.9572
+2025-11-27 21:18:44,513 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 26: Best Score = 0.9572
+2025-11-27 21:18:44,517 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 27: Best Score = 0.9572
+2025-11-27 21:18:46,750 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 28: Best Score = 0.9572
+2025-11-27 21:18:48,000 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 29: Best Score = 0.9572
+2025-11-27 21:18:50,960 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 30: Best Score = 0.9572
+2025-11-27 21:18:50,965 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 31: Best Score = 0.9572
+2025-11-27 21:18:50,969 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 32: Best Score = 0.9572
+2025-11-27 21:18:50,973 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 33: Best Score = 0.9572
+2025-11-27 21:18:54,187 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 34: Best Score = 0.9572
+2025-11-27 21:18:55,993 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 35: Best Score = 0.9572
+2025-11-27 21:18:55,996 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 36: Best Score = 0.9572
+2025-11-27 21:18:58,635 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 37: Best Score = 0.9572
+2025-11-27 21:18:58,638 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 38: Best Score = 0.9572
+2025-11-27 21:18:58,642 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 39: Best Score = 0.9572
+2025-11-27 21:18:59,369 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 40: Best Score = 0.9572
+2025-11-27 21:19:00,742 - HPO_Experiment - INFO - Finished. Best Score: 0.9572
+2025-11-27 21:19:00,747 - HPO_Experiment - INFO - --- Starting Experiment: Wine | GradientBoosting | GridSearch ---
+2025-11-27 21:19:00,751 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:19:00,771 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:19:00,775 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:19:03,991 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 1: Best Score = 0.9429
+2025-11-27 21:19:04,686 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 2: Best Score = 0.9429
+2025-11-27 21:19:06,569 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 3: Best Score = 0.9715
+2025-11-27 21:19:10,562 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 4: Best Score = 0.9715
+2025-11-27 21:19:12,408 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 5: Best Score = 0.9715
+2025-11-27 21:19:15,421 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 6: Best Score = 0.9715
+2025-11-27 21:19:17,763 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 7: Best Score = 0.9715
+2025-11-27 21:19:18,523 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 8: Best Score = 0.9715
+2025-11-27 21:19:19,232 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 9: Best Score = 0.9715
+2025-11-27 21:19:19,954 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 10: Best Score = 0.9715
+2025-11-27 21:19:22,524 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 11: Best Score = 0.9715
+2025-11-27 21:19:25,012 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 12: Best Score = 0.9715
+2025-11-27 21:19:27,472 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 13: Best Score = 0.9715
+2025-11-27 21:19:30,114 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 14: Best Score = 0.9715
+2025-11-27 21:19:33,961 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 15: Best Score = 0.9715
+2025-11-27 21:19:34,999 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 16: Best Score = 0.9715
+2025-11-27 21:19:35,982 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 17: Best Score = 0.9715
+2025-11-27 21:19:37,628 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 18: Best Score = 0.9715
+2025-11-27 21:19:38,601 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 19: Best Score = 0.9715
+2025-11-27 21:19:43,094 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 20: Best Score = 0.9715
+2025-11-27 21:19:45,844 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 21: Best Score = 0.9715
+2025-11-27 21:19:46,618 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 22: Best Score = 0.9715
+2025-11-27 21:19:50,586 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 23: Best Score = 0.9715
+2025-11-27 21:19:53,879 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 24: Best Score = 0.9715
+2025-11-27 21:19:56,730 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 25: Best Score = 0.9715
+2025-11-27 21:19:57,445 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 26: Best Score = 0.9715
+2025-11-27 21:19:58,760 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 27: Best Score = 0.9715
+2025-11-27 21:20:00,148 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 28: Best Score = 0.9715
+2025-11-27 21:20:02,912 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 29: Best Score = 0.9715
+2025-11-27 21:20:04,900 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 30: Best Score = 0.9715
+2025-11-27 21:20:06,385 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 31: Best Score = 0.9715
+2025-11-27 21:20:10,373 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 32: Best Score = 0.9715
+2025-11-27 21:20:12,089 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 33: Best Score = 0.9715
+2025-11-27 21:20:13,370 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 34: Best Score = 0.9715
+2025-11-27 21:20:14,314 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 35: Best Score = 0.9715
+2025-11-27 21:20:16,144 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 36: Best Score = 0.9715
+2025-11-27 21:20:17,191 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 37: Best Score = 0.9715
+2025-11-27 21:20:18,764 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 38: Best Score = 0.9715
+2025-11-27 21:20:19,477 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 39: Best Score = 0.9715
+2025-11-27 21:20:20,154 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 40: Best Score = 0.9715
+2025-11-27 21:20:21,393 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 41: Best Score = 0.9715
+2025-11-27 21:20:24,502 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 42: Best Score = 0.9715
+2025-11-27 21:20:27,759 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 43: Best Score = 0.9715
+2025-11-27 21:20:28,496 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 44: Best Score = 0.9715
+2025-11-27 21:20:29,214 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 45: Best Score = 0.9715
+2025-11-27 21:20:31,241 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 46: Best Score = 0.9715
+2025-11-27 21:20:36,656 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 47: Best Score = 0.9715
+2025-11-27 21:20:40,817 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 48: Best Score = 0.9715
+2025-11-27 21:20:42,660 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 49: Best Score = 0.9715
+2025-11-27 21:20:43,725 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 50: Best Score = 0.9715
+2025-11-27 21:20:45,057 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 51: Best Score = 0.9715
+2025-11-27 21:20:46,547 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 52: Best Score = 0.9715
+2025-11-27 21:20:49,188 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 53: Best Score = 0.9715
+2025-11-27 21:20:49,832 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 54: Best Score = 0.9715
+2025-11-27 21:20:50,868 - HPO_Experiment - INFO - Finished. Best Score: 0.9715
+2025-11-27 21:20:50,871 - HPO_Experiment - INFO - --- Starting Experiment: Wine | GradientBoosting | IWD_Base ---
+2025-11-27 21:20:50,873 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:20:50,883 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:20:50,885 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:20:58,414 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 1: Best Score = 0.9715
+2025-11-27 21:20:58,427 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 2: Best Score = 0.9715
+2025-11-27 21:20:58,439 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 3: Best Score = 0.9715
+2025-11-27 21:20:58,450 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 4: Best Score = 0.9715
+2025-11-27 21:20:58,461 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 5: Best Score = 0.9715
+2025-11-27 21:20:58,471 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 6: Best Score = 0.9715
+2025-11-27 21:20:58,481 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 7: Best Score = 0.9715
+2025-11-27 21:20:58,490 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 8: Best Score = 0.9715
+2025-11-27 21:20:58,498 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 9: Best Score = 0.9715
+2025-11-27 21:20:58,510 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 10: Best Score = 0.9715
+2025-11-27 21:20:58,516 - HPO_Experiment - INFO - Early stopping triggered.
+2025-11-27 21:20:59,671 - HPO_Experiment - INFO - Finished. Best Score: 0.9715
+2025-11-27 21:20:59,674 - HPO_Experiment - INFO - --- Starting Experiment: Wine | GradientBoosting | IWD_Fuzzy ---
+2025-11-27 21:20:59,676 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:20:59,686 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:20:59,688 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:21:14,705 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 0: Diversity=0.50, New Rho=0.90, Best Score = 0.9575
+2025-11-27 21:21:14,716 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 1: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,725 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 2: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,738 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 3: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,750 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 4: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,760 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 5: Diversity=0.20, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,769 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 6: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,783 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 7: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,795 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 8: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,806 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 9: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,817 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 10: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,827 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 11: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,838 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 12: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,849 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 13: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,858 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 14: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,864 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 15: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,872 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 16: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,880 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 17: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,888 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 18: Diversity=0.20, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,898 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 19: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,907 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 20: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,915 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 21: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,925 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 22: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,934 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 23: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,941 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 24: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,949 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 25: Diversity=0.20, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,958 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 26: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,967 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 27: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,976 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 28: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,983 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 29: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:14,992 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 30: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,000 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 31: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,010 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 32: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,017 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 33: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,025 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 34: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,031 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 35: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,039 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 36: Diversity=0.20, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,046 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 37: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,053 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 38: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:15,060 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 39: Diversity=0.30, New Rho=0.72, Best Score = 0.9575
+2025-11-27 21:21:16,156 - HPO_Experiment - INFO - Finished. Best Score: 0.9575
+2025-11-27 21:21:16,158 - HPO_Experiment - INFO - --- Starting Experiment: Wine | GradientBoosting | IWD_Requisimule_LS ---
+2025-11-27 21:21:16,161 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:21:16,171 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:21:16,173 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:22:06,985 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 0: Best Score = 0.9715
+2025-11-27 21:22:06,993 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 1: Best Score = 0.9715
+2025-11-27 21:22:07,008 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 2: Best Score = 0.9715
+2025-11-27 21:22:07,020 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 3: Best Score = 0.9715
+2025-11-27 21:22:07,032 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 4: Best Score = 0.9715
+2025-11-27 21:22:07,047 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:22:07,054 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 5: Best Score = 0.9715
+2025-11-27 21:22:39,801 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 6: Best Score = 0.9715
+2025-11-27 21:22:39,811 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 7: Best Score = 0.9715
+2025-11-27 21:22:39,827 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 8: Best Score = 0.9715
+2025-11-27 21:22:39,836 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 9: Best Score = 0.9715
+2025-11-27 21:22:39,848 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:22:39,853 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 10: Best Score = 0.9715
+2025-11-27 21:22:41,232 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 11: Best Score = 0.9715
+2025-11-27 21:22:41,246 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 12: Best Score = 0.9715
+2025-11-27 21:22:41,261 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 13: Best Score = 0.9715
+2025-11-27 21:22:41,273 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 14: Best Score = 0.9715
+2025-11-27 21:22:41,282 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:22:41,287 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 15: Best Score = 0.9715
+2025-11-27 21:22:45,817 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 16: Best Score = 0.9715
+2025-11-27 21:22:45,824 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 17: Best Score = 0.9715
+2025-11-27 21:22:45,831 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 18: Best Score = 0.9715
+2025-11-27 21:22:45,837 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 19: Best Score = 0.9715
+2025-11-27 21:22:45,844 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:22:45,847 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 20: Best Score = 0.9715
+2025-11-27 21:22:54,299 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 21: Best Score = 0.9715
+2025-11-27 21:22:54,312 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 22: Best Score = 0.9715
+2025-11-27 21:22:54,327 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 23: Best Score = 0.9715
+2025-11-27 21:22:54,344 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 24: Best Score = 0.9715
+2025-11-27 21:22:54,358 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:22:54,364 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 25: Best Score = 0.9715
+2025-11-27 21:22:57,375 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 26: Best Score = 0.9715
+2025-11-27 21:22:57,393 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 27: Best Score = 0.9715
+2025-11-27 21:22:57,413 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 28: Best Score = 0.9715
+2025-11-27 21:22:57,427 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 29: Best Score = 0.9715
+2025-11-27 21:22:57,440 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:22:57,447 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 30: Best Score = 0.9715
+2025-11-27 21:22:58,893 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 31: Best Score = 0.9715
+2025-11-27 21:22:58,906 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 32: Best Score = 0.9715
+2025-11-27 21:22:58,917 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 33: Best Score = 0.9715
+2025-11-27 21:22:58,925 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 34: Best Score = 0.9715
+2025-11-27 21:22:58,933 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:22:58,937 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 35: Best Score = 0.9715
+2025-11-27 21:22:58,944 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 36: Best Score = 0.9715
+2025-11-27 21:22:58,953 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 37: Best Score = 0.9715
+2025-11-27 21:22:58,961 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 38: Best Score = 0.9715
+2025-11-27 21:22:58,969 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 39: Best Score = 0.9715
+2025-11-27 21:23:00,278 - HPO_Experiment - INFO - Finished. Best Score: 0.9715
+2025-11-27 21:23:00,280 - HPO_Experiment - INFO - --- Starting Experiment: Wine | GradientBoosting | IWD_Swarm ---
+2025-11-27 21:23:00,283 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:00,291 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:00,294 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:23:07,679 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 0: Best Score = 0.9069
+2025-11-27 21:23:07,692 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 1: Best Score = 0.9069
+2025-11-27 21:23:07,702 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 2: Best Score = 0.9069
+2025-11-27 21:23:07,710 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 3: Best Score = 0.9069
+2025-11-27 21:23:07,717 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 4: Best Score = 0.9069
+2025-11-27 21:23:07,724 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 5: Best Score = 0.9069
+2025-11-27 21:23:07,732 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 6: Best Score = 0.9069
+2025-11-27 21:23:07,742 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 7: Best Score = 0.9069
+2025-11-27 21:23:07,749 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 8: Best Score = 0.9069
+2025-11-27 21:23:07,758 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 9: Best Score = 0.9069
+2025-11-27 21:23:07,766 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 10: Best Score = 0.9069
+2025-11-27 21:23:07,774 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 11: Best Score = 0.9069
+2025-11-27 21:23:07,782 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 12: Best Score = 0.9069
+2025-11-27 21:23:07,789 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 13: Best Score = 0.9069
+2025-11-27 21:23:07,797 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 14: Best Score = 0.9069
+2025-11-27 21:23:07,805 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 15: Best Score = 0.9069
+2025-11-27 21:23:07,813 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 16: Best Score = 0.9069
+2025-11-27 21:23:07,821 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 17: Best Score = 0.9069
+2025-11-27 21:23:07,831 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 18: Best Score = 0.9069
+2025-11-27 21:23:07,839 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 19: Best Score = 0.9069
+2025-11-27 21:23:07,847 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 20: Best Score = 0.9069
+2025-11-27 21:23:07,854 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 21: Best Score = 0.9069
+2025-11-27 21:23:07,861 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 22: Best Score = 0.9069
+2025-11-27 21:23:07,869 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 23: Best Score = 0.9069
+2025-11-27 21:23:07,876 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 24: Best Score = 0.9069
+2025-11-27 21:23:07,883 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 25: Best Score = 0.9069
+2025-11-27 21:23:07,891 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 26: Best Score = 0.9069
+2025-11-27 21:23:07,898 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 27: Best Score = 0.9069
+2025-11-27 21:23:07,907 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 28: Best Score = 0.9069
+2025-11-27 21:23:07,915 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 29: Best Score = 0.9069
+2025-11-27 21:23:07,922 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 30: Best Score = 0.9069
+2025-11-27 21:23:07,930 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 31: Best Score = 0.9069
+2025-11-27 21:23:07,937 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 32: Best Score = 0.9069
+2025-11-27 21:23:07,947 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 33: Best Score = 0.9069
+2025-11-27 21:23:07,954 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 34: Best Score = 0.9069
+2025-11-27 21:23:07,961 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 35: Best Score = 0.9069
+2025-11-27 21:23:07,968 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 36: Best Score = 0.9069
+2025-11-27 21:23:07,975 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 37: Best Score = 0.9069
+2025-11-27 21:23:07,984 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 38: Best Score = 0.9069
+2025-11-27 21:23:07,991 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 39: Best Score = 0.9069
+2025-11-27 21:23:09,135 - HPO_Experiment - INFO - Finished. Best Score: 0.9069
+2025-11-27 21:23:09,144 - HPO_Experiment - INFO - --- Starting Experiment: Wine | GradientBoosting | IWD_HMM ---
+2025-11-27 21:23:09,148 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:09,162 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:09,164 - HPO_Experiment - DEBUG - Graph built with 4 layers corresponding to parameters: ['n_estimators', 'learning_rate', 'max_depth', 'subsample']
+2025-11-27 21:23:25,309 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 0: State=1, Imp=inf, Best Score = 0.9715
+2025-11-27 21:23:27,727 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 1: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,740 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 2: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,753 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 3: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,765 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 4: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,778 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 5: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,790 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 6: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,802 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 7: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,813 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 8: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,823 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 9: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,832 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 10: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,840 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 11: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,847 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 12: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,856 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 13: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,864 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 14: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,872 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 15: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,881 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 16: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,888 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 17: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,897 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 18: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,904 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 19: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,912 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 20: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,921 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 21: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,929 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 22: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,937 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 23: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,945 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 24: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,952 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 25: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,960 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 26: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,968 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 27: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,976 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 28: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,984 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 29: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:27,995 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 30: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,003 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 31: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,014 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 32: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,024 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 33: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,031 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 34: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,037 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 35: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,044 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 36: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,051 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 37: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,058 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 38: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:28,066 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 39: State=0, Imp=0.0000, Best Score = 0.9715
+2025-11-27 21:23:29,163 - HPO_Experiment - INFO - Finished. Best Score: 0.9715
+2025-11-27 21:23:29,166 - HPO_Experiment - INFO - --- Starting Experiment: Wine | LinearModel | RandomSearch ---
+2025-11-27 21:23:29,168 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:29,179 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:29,184 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:23:30,732 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 1: Best Score = 0.9640
+2025-11-27 21:23:30,764 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 2: Best Score = 0.9717
+2025-11-27 21:23:30,806 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 3: Best Score = 0.9717
+2025-11-27 21:23:30,854 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 4: Best Score = 0.9790
+2025-11-27 21:23:30,898 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 5: Best Score = 0.9790
+2025-11-27 21:23:30,940 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 6: Best Score = 0.9790
+2025-11-27 21:23:30,943 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 7: Best Score = 0.9790
+2025-11-27 21:23:30,945 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 8: Best Score = 0.9790
+2025-11-27 21:23:30,948 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 9: Best Score = 0.9790
+2025-11-27 21:23:30,951 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 10: Best Score = 0.9790
+2025-11-27 21:23:30,991 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 11: Best Score = 0.9790
+2025-11-27 21:23:30,996 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 12: Best Score = 0.9790
+2025-11-27 21:23:31,000 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 13: Best Score = 0.9790
+2025-11-27 21:23:31,004 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 14: Best Score = 0.9790
+2025-11-27 21:23:31,009 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 15: Best Score = 0.9790
+2025-11-27 21:23:31,013 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 16: Best Score = 0.9790
+2025-11-27 21:23:31,019 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 17: Best Score = 0.9790
+2025-11-27 21:23:31,021 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 18: Best Score = 0.9790
+2025-11-27 21:23:31,024 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 19: Best Score = 0.9790
+2025-11-27 21:23:31,027 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 20: Best Score = 0.9790
+2025-11-27 21:23:31,074 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 21: Best Score = 0.9790
+2025-11-27 21:23:31,077 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 22: Best Score = 0.9790
+2025-11-27 21:23:31,079 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 23: Best Score = 0.9790
+2025-11-27 21:23:31,081 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 24: Best Score = 0.9790
+2025-11-27 21:23:31,083 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 25: Best Score = 0.9790
+2025-11-27 21:23:31,085 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 26: Best Score = 0.9790
+2025-11-27 21:23:31,087 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 27: Best Score = 0.9790
+2025-11-27 21:23:31,090 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 28: Best Score = 0.9790
+2025-11-27 21:23:31,093 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 29: Best Score = 0.9790
+2025-11-27 21:23:31,095 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 30: Best Score = 0.9790
+2025-11-27 21:23:31,097 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 31: Best Score = 0.9790
+2025-11-27 21:23:31,099 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 32: Best Score = 0.9790
+2025-11-27 21:23:31,101 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 33: Best Score = 0.9790
+2025-11-27 21:23:31,106 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 34: Best Score = 0.9790
+2025-11-27 21:23:31,112 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 35: Best Score = 0.9790
+2025-11-27 21:23:31,122 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 36: Best Score = 0.9790
+2025-11-27 21:23:31,129 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 37: Best Score = 0.9790
+2025-11-27 21:23:31,135 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 38: Best Score = 0.9790
+2025-11-27 21:23:31,142 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 39: Best Score = 0.9790
+2025-11-27 21:23:31,149 - HPO_Experiment - INFO - [RandomSearchOptimizer] Iter 40: Best Score = 0.9790
+2025-11-27 21:23:32,348 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+2025-11-27 21:23:32,355 - HPO_Experiment - INFO - --- Starting Experiment: Wine | LinearModel | GridSearch ---
+2025-11-27 21:23:32,361 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:32,377 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:32,384 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:23:34,360 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 1: Best Score = 0.9640
+2025-11-27 21:23:34,417 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 2: Best Score = 0.9717
+2025-11-27 21:23:34,477 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 3: Best Score = 0.9717
+2025-11-27 21:23:34,523 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 4: Best Score = 0.9717
+2025-11-27 21:23:34,585 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 5: Best Score = 0.9790
+2025-11-27 21:23:34,643 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 6: Best Score = 0.9790
+2025-11-27 21:23:34,696 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 7: Best Score = 0.9790
+2025-11-27 21:23:34,748 - HPO_Experiment - INFO - [GridSearchOptimizer] Iter 8: Best Score = 0.9790
+2025-11-27 21:23:35,976 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+2025-11-27 21:23:35,981 - HPO_Experiment - INFO - --- Starting Experiment: Wine | LinearModel | IWD_Base ---
+2025-11-27 21:23:35,986 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:36,001 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:36,006 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:23:37,980 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 1: Best Score = 0.9790
+2025-11-27 21:23:38,013 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 2: Best Score = 0.9790
+2025-11-27 21:23:38,018 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 3: Best Score = 0.9790
+2025-11-27 21:23:38,023 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 4: Best Score = 0.9790
+2025-11-27 21:23:38,029 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 5: Best Score = 0.9790
+2025-11-27 21:23:38,033 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 6: Best Score = 0.9790
+2025-11-27 21:23:38,038 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 7: Best Score = 0.9790
+2025-11-27 21:23:38,043 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 8: Best Score = 0.9790
+2025-11-27 21:23:38,048 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 9: Best Score = 0.9790
+2025-11-27 21:23:38,053 - HPO_Experiment - INFO - [BaseIWDOptimizer] Iter 10: Best Score = 0.9790
+2025-11-27 21:23:38,056 - HPO_Experiment - INFO - Early stopping triggered.
+2025-11-27 21:23:39,268 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+2025-11-27 21:23:39,272 - HPO_Experiment - INFO - --- Starting Experiment: Wine | LinearModel | IWD_Fuzzy ---
+2025-11-27 21:23:39,277 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:39,291 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:39,296 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:23:40,912 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 0: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,922 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 1: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,928 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 2: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,935 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 3: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,942 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 4: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,946 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 5: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,951 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 6: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,957 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 7: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,963 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 8: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,969 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 9: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,974 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 10: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,979 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 11: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,984 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 12: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,990 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 13: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:40,995 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 14: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,001 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 15: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,006 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 16: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,011 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 17: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,016 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 18: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,021 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 19: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,026 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 20: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,032 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 21: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,037 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 22: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,042 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 23: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,048 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 24: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,054 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 25: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,058 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 26: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,064 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 27: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,069 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 28: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,074 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 29: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,078 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 30: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,084 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 31: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,089 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 32: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,097 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 33: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,103 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 34: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,109 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 35: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,116 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 36: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,124 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 37: Diversity=0.30, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,132 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 38: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:41,139 - HPO_Experiment - INFO - [FuzzyAdaptiveIWD] Iter 39: Diversity=0.40, New Rho=0.72, Best Score = 0.9790
+2025-11-27 21:23:42,309 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+2025-11-27 21:23:42,311 - HPO_Experiment - INFO - --- Starting Experiment: Wine | LinearModel | IWD_Requisimule_LS ---
+2025-11-27 21:23:42,312 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:42,320 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:42,322 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:23:44,022 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 0: Best Score = 0.9790
+2025-11-27 21:23:44,036 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 1: Best Score = 0.9790
+2025-11-27 21:23:44,047 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 2: Best Score = 0.9790
+2025-11-27 21:23:44,053 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 3: Best Score = 0.9790
+2025-11-27 21:23:44,060 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 4: Best Score = 0.9790
+2025-11-27 21:23:44,066 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:23:44,071 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 5: Best Score = 0.9790
+2025-11-27 21:23:44,077 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 6: Best Score = 0.9790
+2025-11-27 21:23:44,084 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 7: Best Score = 0.9790
+2025-11-27 21:23:44,092 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 8: Best Score = 0.9790
+2025-11-27 21:23:44,100 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 9: Best Score = 0.9790
+2025-11-27 21:23:44,107 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:23:44,113 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 10: Best Score = 0.9790
+2025-11-27 21:23:44,119 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 11: Best Score = 0.9790
+2025-11-27 21:23:44,127 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 12: Best Score = 0.9790
+2025-11-27 21:23:44,134 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 13: Best Score = 0.9790
+2025-11-27 21:23:44,140 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 14: Best Score = 0.9790
+2025-11-27 21:23:44,146 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:23:44,150 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 15: Best Score = 0.9790
+2025-11-27 21:23:44,155 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 16: Best Score = 0.9790
+2025-11-27 21:23:44,164 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 17: Best Score = 0.9790
+2025-11-27 21:23:44,178 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 18: Best Score = 0.9790
+2025-11-27 21:23:44,191 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 19: Best Score = 0.9790
+2025-11-27 21:23:44,199 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:23:44,202 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 20: Best Score = 0.9790
+2025-11-27 21:23:44,209 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 21: Best Score = 0.9790
+2025-11-27 21:23:44,216 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 22: Best Score = 0.9790
+2025-11-27 21:23:44,225 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 23: Best Score = 0.9790
+2025-11-27 21:23:44,233 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 24: Best Score = 0.9790
+2025-11-27 21:23:44,240 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:23:44,244 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 25: Best Score = 0.9790
+2025-11-27 21:23:44,250 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 26: Best Score = 0.9790
+2025-11-27 21:23:44,260 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 27: Best Score = 0.9790
+2025-11-27 21:23:44,269 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 28: Best Score = 0.9790
+2025-11-27 21:23:44,275 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 29: Best Score = 0.9790
+2025-11-27 21:23:44,281 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:23:44,285 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 30: Best Score = 0.9790
+2025-11-27 21:23:44,292 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 31: Best Score = 0.9790
+2025-11-27 21:23:44,298 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 32: Best Score = 0.9790
+2025-11-27 21:23:44,306 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 33: Best Score = 0.9790
+2025-11-27 21:23:44,314 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 34: Best Score = 0.9790
+2025-11-27 21:23:44,321 - HPO_Experiment - INFO - [Requisimule] Stagnation detected. Resetting Graph Soil.
+2025-11-27 21:23:44,326 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 35: Best Score = 0.9790
+2025-11-27 21:23:44,332 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 36: Best Score = 0.9790
+2025-11-27 21:23:44,339 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 37: Best Score = 0.9790
+2025-11-27 21:23:44,347 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 38: Best Score = 0.9790
+2025-11-27 21:23:44,354 - HPO_Experiment - INFO - [RequisimuleIWD] Iter 39: Best Score = 0.9790
+2025-11-27 21:23:45,503 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+2025-11-27 21:23:45,508 - HPO_Experiment - INFO - --- Starting Experiment: Wine | LinearModel | IWD_Swarm ---
+2025-11-27 21:23:45,512 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:45,527 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:45,534 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:23:47,246 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 0: Best Score = 0.9790
+2025-11-27 21:23:47,258 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 1: Best Score = 0.9790
+2025-11-27 21:23:47,272 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 2: Best Score = 0.9790
+2025-11-27 21:23:47,284 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 3: Best Score = 0.9790
+2025-11-27 21:23:47,294 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 4: Best Score = 0.9790
+2025-11-27 21:23:47,302 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 5: Best Score = 0.9790
+2025-11-27 21:23:47,313 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 6: Best Score = 0.9790
+2025-11-27 21:23:47,323 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 7: Best Score = 0.9790
+2025-11-27 21:23:47,335 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 8: Best Score = 0.9790
+2025-11-27 21:23:47,345 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 9: Best Score = 0.9790
+2025-11-27 21:23:47,355 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 10: Best Score = 0.9790
+2025-11-27 21:23:47,364 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 11: Best Score = 0.9790
+2025-11-27 21:23:47,375 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 12: Best Score = 0.9790
+2025-11-27 21:23:47,384 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 13: Best Score = 0.9790
+2025-11-27 21:23:47,396 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 14: Best Score = 0.9790
+2025-11-27 21:23:47,405 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 15: Best Score = 0.9790
+2025-11-27 21:23:47,416 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 16: Best Score = 0.9790
+2025-11-27 21:23:47,422 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 17: Best Score = 0.9790
+2025-11-27 21:23:47,428 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 18: Best Score = 0.9790
+2025-11-27 21:23:47,434 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 19: Best Score = 0.9790
+2025-11-27 21:23:47,440 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 20: Best Score = 0.9790
+2025-11-27 21:23:47,446 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 21: Best Score = 0.9790
+2025-11-27 21:23:47,456 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 22: Best Score = 0.9790
+2025-11-27 21:23:47,463 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 23: Best Score = 0.9790
+2025-11-27 21:23:47,472 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 24: Best Score = 0.9790
+2025-11-27 21:23:47,478 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 25: Best Score = 0.9790
+2025-11-27 21:23:47,485 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 26: Best Score = 0.9790
+2025-11-27 21:23:47,490 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 27: Best Score = 0.9790
+2025-11-27 21:23:47,498 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 28: Best Score = 0.9790
+2025-11-27 21:23:47,505 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 29: Best Score = 0.9790
+2025-11-27 21:23:47,510 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 30: Best Score = 0.9790
+2025-11-27 21:23:47,514 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 31: Best Score = 0.9790
+2025-11-27 21:23:47,518 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 32: Best Score = 0.9790
+2025-11-27 21:23:47,522 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 33: Best Score = 0.9790
+2025-11-27 21:23:47,527 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 34: Best Score = 0.9790
+2025-11-27 21:23:47,532 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 35: Best Score = 0.9790
+2025-11-27 21:23:47,536 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 36: Best Score = 0.9790
+2025-11-27 21:23:47,539 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 37: Best Score = 0.9790
+2025-11-27 21:23:47,544 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 38: Best Score = 0.9790
+2025-11-27 21:23:47,549 - HPO_Experiment - INFO - [SwarmEnhancedIWD] Iter 39: Best Score = 0.9790
+2025-11-27 21:23:48,739 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+2025-11-27 21:23:48,742 - HPO_Experiment - INFO - --- Starting Experiment: Wine | LinearModel | IWD_HMM ---
+2025-11-27 21:23:48,746 - HPO_Experiment - INFO - Loading dataset: Wine
+2025-11-27 21:23:48,760 - HPO_Experiment - INFO - Dataset shapes: X_train=(142, 13), y_train=(142,), X_test=(36, 13), y_test=(36,)
+2025-11-27 21:23:48,765 - HPO_Experiment - DEBUG - Graph built with 2 layers corresponding to parameters: ['C', 'fit_intercept']
+2025-11-27 21:23:51,318 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 0: State=1, Imp=inf, Best Score = 0.9650
+2025-11-27 21:23:51,369 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 1: State=1, Imp=0.0067, Best Score = 0.9717
+2025-11-27 21:23:51,424 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 2: State=1, Imp=0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,432 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 3: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,439 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 4: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,448 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 5: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,458 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 6: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,464 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 7: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,473 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 8: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,482 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 9: State=0, Imp=-0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,493 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 10: State=0, Imp=0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,504 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 11: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,515 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 12: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,523 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 13: State=0, Imp=-0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,533 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 14: State=0, Imp=0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,541 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 15: State=0, Imp=-0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,548 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 16: State=0, Imp=0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,554 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 17: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,560 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 18: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,566 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 19: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,572 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 20: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,578 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 21: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,582 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 22: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,589 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 23: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,594 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 24: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,600 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 25: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,605 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 26: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,610 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 27: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,617 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 28: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,622 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 29: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,628 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 30: State=0, Imp=-0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,633 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 31: State=0, Imp=0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,638 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 32: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,644 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 33: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,651 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 34: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,657 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 35: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,662 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 36: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,668 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 37: State=0, Imp=0.0000, Best Score = 0.9790
+2025-11-27 21:23:51,672 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 38: State=0, Imp=-0.0073, Best Score = 0.9790
+2025-11-27 21:23:51,678 - HPO_Experiment - INFO - [HMMAdaptiveIWD] Iter 39: State=0, Imp=0.0073, Best Score = 0.9790
+2025-11-27 21:23:52,867 - HPO_Experiment - INFO - Finished. Best Score: 0.9790
+
+
+=== Experiment Summary ===
+         Dataset             Model         Optimizer     Score     Runtime
+0   BreastCancer               SVM      RandomSearch  0.969024   12.232844
+1   BreastCancer               SVM        GridSearch  0.969024    5.401026
+2   BreastCancer               SVM  BaseIWDOptimizer  0.960239    1.142027
+3   BreastCancer               SVM          FuzzyIWD  0.962190    0.778592
+4   BreastCancer               SVM    RequisimuleIWD  0.969024    5.032588
+5   BreastCancer               SVM          SwarmIWD  0.964746    1.165928
+6   BreastCancer               SVM            HMMIWD  0.964510    1.189837
+7   BreastCancer  GradientBoosting      RandomSearch  0.958073   67.383963
+8   BreastCancer  GradientBoosting        GridSearch  0.958090  122.000713
+9   BreastCancer  GradientBoosting  BaseIWDOptimizer  0.951528   12.843815
+10  BreastCancer  GradientBoosting          FuzzyIWD  0.936598    5.663667
+11  BreastCancer  GradientBoosting    RequisimuleIWD  0.958090  119.902262
+12  BreastCancer  GradientBoosting          SwarmIWD  0.947220    7.317250
+13  BreastCancer  GradientBoosting            HMMIWD  0.955816   22.151386
+14  BreastCancer       LinearModel      RandomSearch  0.973630    0.444710
+15  BreastCancer       LinearModel        GridSearch  0.973630    0.553835
+16  BreastCancer       LinearModel  BaseIWDOptimizer  0.973437    0.241650
+17  BreastCancer       LinearModel          FuzzyIWD  0.973630    0.362759
+18  BreastCancer       LinearModel    RequisimuleIWD  0.973630    0.610030
+19  BreastCancer       LinearModel          SwarmIWD  0.973437    0.430107
+20  BreastCancer       LinearModel            HMMIWD  0.973437    0.486181
+21          Wine               SVM      RandomSearch  0.979054    1.482768
+22          Wine               SVM        GridSearch  0.979054    3.684414
+23          Wine               SVM  BaseIWDOptimizer  0.971690    0.399657
+24          Wine               SVM          FuzzyIWD  0.971690    0.665583
+25          Wine               SVM    RequisimuleIWD  0.979054    3.027680
+26          Wine               SVM          SwarmIWD  0.978968    0.648243
+27          Wine               SVM            HMMIWD  0.971690    0.899964
+28          Wine  GradientBoosting      RandomSearch  0.957185   57.162357
+29          Wine  GradientBoosting        GridSearch  0.971514  107.469383
+30          Wine  GradientBoosting  BaseIWDOptimizer  0.971514    5.749556
+31          Wine  GradientBoosting          FuzzyIWD  0.957463   13.754898
+32          Wine  GradientBoosting    RequisimuleIWD  0.971514  101.290354
+33          Wine  GradientBoosting          SwarmIWD  0.906878    5.792583
+34          Wine  GradientBoosting            HMMIWD  0.971514   17.387346
+35          Wine       LinearModel      RandomSearch  0.979010    0.452646
+36          Wine       LinearModel        GridSearch  0.979010    0.434247
+37          Wine       LinearModel  BaseIWDOptimizer  0.979010    0.158497
+38          Wine       LinearModel          FuzzyIWD  0.979010    0.350494
+39          Wine       LinearModel    RequisimuleIWD  0.979010    0.581960
+40          Wine       LinearModel          SwarmIWD  0.979010    0.529511
+41          Wine       LinearModel            HMMIWD  0.979010    0.521605
